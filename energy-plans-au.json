@@ -1,6 +1,6 @@
 {
-  "version": "0.24.0",
-  "asOf": "2026-11-22",
+  "version": "0.25.0",
+  "asOf": "2026-11-29",
   "currency": "AUD",
   "disclaimer": "All rates are indicative starting points, not current offers. Electricity prices vary by distribution zone and change at least annually (1 July). The app must always show the user the prefilled numbers and let them correct every rate against their own bill before use.",
   "states": [
@@ -432,7 +432,7 @@
               "source": "alintaenergy.com.au HomeEV page, checked 8 Aug 2026: 8c/kWh 12am-6am is published and VERIFIED ('just 8c/kWh from 12am to 6am'). Day rates and the official state list are postcode-gated - the day figure here is an indicative estimate, correct against your bill. Proof of EV ownership and a smart meter required; reasonable use policy applies to the 8c window."
             },
             {
-              "id": "ali1151049mre4",
+              "id": "ali1151049mre5",
               "name": "SolarBalance Ready - Demand Single Rate",
               "type": "flat",
               "flatRatePerKWh": 0.2758,
@@ -441,7 +441,7 @@
               "feedInTariffPerKWh": 0.1
             },
             {
-              "id": "ali1151052mre4",
+              "id": "ali1151052mre5",
               "name": "SolarBalance Ready - Single Rate",
               "type": "flat",
               "flatRatePerKWh": 0.2714,
@@ -450,7 +450,7 @@
               "feedInTariffPerKWh": 0.1
             },
             {
-              "id": "ali1151050mre4",
+              "id": "ali1151050mre5",
               "name": "SolarBalance Ready - Time of Use",
               "type": "timeOfUse",
               "windows": [
@@ -1437,7 +1437,7 @@
               "feedInTariffPerKWh": 0.02
             },
             {
-              "id": "fp11199059mre1",
+              "id": "fp11199059mre2",
               "name": "Happy Hour Battery+Solar+EV: Variable Prices (estimate)",
               "type": "flat",
               "flatRatePerKWh": 0.3005,
@@ -1583,7 +1583,7 @@
           "name": "GloBird Energy",
           "plans": [
             {
-              "id": "glo1202261mre1",
+              "id": "glo1221656mre1",
               "name": "EASYEV Residential (Flexible Rate)-Energex",
               "type": "timeOfUse",
               "windows": [
@@ -1592,49 +1592,49 @@
                   "start": "16:00",
                   "end": "23:00",
                   "days": "all",
-                  "ratePerKWh": 0.418
+                  "ratePerKWh": 0.55
                 },
                 {
                   "label": "Off Peak Usage",
                   "start": "11:00",
-                  "end": "14:00",
+                  "end": "15:00",
                   "days": "all",
-                  "ratePerKWh": 0.06
+                  "ratePerKWh": 0.08
                 },
                 {
                   "label": "Off Peak Usage",
-                  "start": "00:00",
-                  "end": "06:00",
+                  "start": "01:00",
+                  "end": "05:00",
                   "days": "all",
-                  "ratePerKWh": 0.06
+                  "ratePerKWh": 0.08
                 },
                 {
                   "label": "Shoulder Usage",
-                  "start": "06:00",
-                  "end": "11:00",
-                  "days": "all",
-                  "ratePerKWh": 0.2255
-                },
-                {
-                  "label": "Shoulder Usage",
-                  "start": "14:00",
+                  "start": "15:00",
                   "end": "16:00",
                   "days": "all",
-                  "ratePerKWh": 0.2255
+                  "ratePerKWh": 0.33
                 },
                 {
                   "label": "Shoulder Usage",
                   "start": "23:00",
-                  "end": "24:00",
+                  "end": "01:00",
                   "days": "all",
-                  "ratePerKWh": 0.2255
+                  "ratePerKWh": 0.33
+                },
+                {
+                  "label": "Shoulder Usage",
+                  "start": "05:00",
+                  "end": "11:00",
+                  "days": "all",
+                  "ratePerKWh": 0.33
                 }
               ],
               "indicative": false,
               "source": "AER Energy Made Easy CDR feed"
             },
             {
-              "id": "glo1215754mre1",
+              "id": "glo1221666mre1",
               "name": "FOUR4FREE Residential (Flexible Rate)-Energex",
               "type": "timeOfUse",
               "windows": [
@@ -1643,7 +1643,7 @@
                   "start": "16:00",
                   "end": "23:00",
                   "days": "all",
-                  "ratePerKWh": 0.44
+                  "ratePerKWh": 0.495
                 },
                 {
                   "label": "Off Peak Usage",
@@ -1657,21 +1657,21 @@
                   "start": "15:00",
                   "end": "16:00",
                   "days": "all",
-                  "ratePerKWh": 0.275
+                  "ratePerKWh": 0.33
                 },
                 {
                   "label": "Shoulder Usage",
                   "start": "23:00",
                   "end": "24:00",
                   "days": "all",
-                  "ratePerKWh": 0.275
+                  "ratePerKWh": 0.33
                 },
                 {
                   "label": "Shoulder Usage",
                   "start": "00:00",
                   "end": "11:00",
                   "days": "all",
-                  "ratePerKWh": 0.275
+                  "ratePerKWh": 0.33
                 }
               ],
               "indicative": false,
@@ -1723,7 +1723,7 @@
               "feedInTariffPerKWh": 0.0
             },
             {
-              "id": "glo1218566mre1",
+              "id": "glo1221577mre1",
               "name": "SOLARPLUS Residential (Flexible Energy)-Energex",
               "type": "timeOfUse",
               "windows": [
@@ -1732,28 +1732,28 @@
                   "start": "16:00",
                   "end": "21:00",
                   "days": "all",
-                  "ratePerKWh": 0.3597
+                  "ratePerKWh": 0.506
                 },
                 {
                   "label": "Off Peak Usage",
                   "start": "09:00",
                   "end": "16:00",
                   "days": "all",
-                  "ratePerKWh": 0.2475
+                  "ratePerKWh": 0.2992
                 },
                 {
                   "label": "Shoulder Usage",
                   "start": "21:00",
                   "end": "24:00",
                   "days": "all",
-                  "ratePerKWh": 0.2475
+                  "ratePerKWh": 0.2992
                 },
                 {
                   "label": "Shoulder Usage",
                   "start": "00:00",
                   "end": "09:00",
                   "days": "all",
-                  "ratePerKWh": 0.2475
+                  "ratePerKWh": 0.2992
                 }
               ],
               "indicative": false,
@@ -1901,6 +1901,15 @@
           "name": "Momentum Energy",
           "plans": [
             {
+              "id": "mom1220793mre1",
+              "name": "Solar Surplus",
+              "type": "flat",
+              "flatRatePerKWh": 0.2797,
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed",
+              "feedInTariffPerKWh": 0.1
+            },
+            {
               "id": "mom1162902mre2",
               "name": "Bill Boss Electricity",
               "type": "flat",
@@ -2044,6 +2053,36 @@
         {
           "name": "Nectr",
           "plans": [
+            {
+              "id": "ntr1042711mre1",
+              "name": "Battery Evening Export TOU - November 2026",
+              "type": "timeOfUse",
+              "windows": [
+                {
+                  "label": "Peak",
+                  "start": "16:00",
+                  "end": "21:00",
+                  "days": "all",
+                  "ratePerKWh": 0.3699
+                },
+                {
+                  "label": "Off-Peak",
+                  "start": "11:00",
+                  "end": "16:00",
+                  "days": "all",
+                  "ratePerKWh": 0.1488
+                },
+                {
+                  "label": "Shoulder",
+                  "start": "21:00",
+                  "end": "11:00",
+                  "days": "all",
+                  "ratePerKWh": 0.2141
+                }
+              ],
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed"
+            },
             {
               "id": "ntr1154720mre1",
               "name": "Nectr GreenPower - August 2026",
@@ -4646,7 +4685,7 @@
               "source": "alintaenergy.com.au HomeEV page, checked 8 Aug 2026: 8c/kWh 12am-6am is published and VERIFIED ('just 8c/kWh from 12am to 6am'). Day rates and the official state list are postcode-gated - the day figure here is an indicative estimate, correct against your bill. Proof of EV ownership and a smart meter required; reasonable use policy applies to the 8c window."
             },
             {
-              "id": "ali1215502mre2",
+              "id": "ali1215502mre3",
               "name": "SolarBalance Smart - Single Rate (Essential)",
               "type": "flat",
               "flatRatePerKWh": 0.3221,
@@ -4655,7 +4694,7 @@
               "feedInTariffPerKWh": 0.08
             },
             {
-              "id": "ali1215514mre2",
+              "id": "ali1215514mre3",
               "name": "SolarBalance Smart - Time of Use (Essential)",
               "type": "timeOfUse",
               "windows": [
@@ -4714,7 +4753,7 @@
               "feedInTariffPerKWh": 0.08
             },
             {
-              "id": "ali1215501mre2",
+              "id": "ali1215501mre3",
               "name": "SolarBalance Smart - Time of Use (Interval) (Essential)",
               "type": "timeOfUse",
               "windows": [
@@ -4759,7 +4798,7 @@
               "feedInTariffPerKWh": 0.08
             },
             {
-              "id": "ali1215504mre2",
+              "id": "ali1215504mre3",
               "name": "SolarBalance Smart - Demand Single Rate (Ausgrid)",
               "type": "flat",
               "flatRatePerKWh": 0.2754,
@@ -4768,7 +4807,7 @@
               "feedInTariffPerKWh": 0.08
             },
             {
-              "id": "ali1215517mre2",
+              "id": "ali1215517mre3",
               "name": "SolarBalance Smart - Demand Single Rate Intro (Ausgrid)",
               "type": "flat",
               "flatRatePerKWh": 0.3012,
@@ -4777,7 +4816,7 @@
               "feedInTariffPerKWh": 0.08
             },
             {
-              "id": "ali1215505mre2",
+              "id": "ali1215505mre3",
               "name": "SolarBalance Smart - Demand Time of Use (Ausgrid)",
               "type": "timeOfUse",
               "windows": [
@@ -4829,7 +4868,7 @@
               "feedInTariffPerKWh": 0.08
             },
             {
-              "id": "ali1215511mre2",
+              "id": "ali1215511mre3",
               "name": "SolarBalance Smart - Demand Single Rate (Endeavour)",
               "type": "flat",
               "flatRatePerKWh": 0.3235,
@@ -4838,7 +4877,7 @@
               "feedInTariffPerKWh": 0.08
             },
             {
-              "id": "ali1215507mre2",
+              "id": "ali1215507mre3",
               "name": "SolarBalance Smart - Single Rate (Endeavour)",
               "type": "flat",
               "flatRatePerKWh": 0.3103,
@@ -4847,7 +4886,7 @@
               "feedInTariffPerKWh": 0.08
             },
             {
-              "id": "ali1215508mre2",
+              "id": "ali1215508mre3",
               "name": "SolarBalance Smart - Time of Use (Endeavour)",
               "type": "timeOfUse",
               "windows": [
@@ -5659,7 +5698,7 @@
               "feedInTariffPerKWh": 0.08
             },
             {
-              "id": "ene379607mre51",
+              "id": "ene379607mre52",
               "name": "Flexi Plan (Ausgrid)",
               "type": "flat",
               "flatRatePerKWh": 0.2916,
@@ -5668,7 +5707,7 @@
               "feedInTariffPerKWh": 0.03
             },
             {
-              "id": "ene379619mre51",
+              "id": "ene379619mre52",
               "name": "Flexi Plan (Ausgrid)",
               "type": "flat",
               "flatRatePerKWh": 0.2916,
@@ -5677,7 +5716,7 @@
               "feedInTariffPerKWh": 0.03
             },
             {
-              "id": "ene379626mre51",
+              "id": "ene379626mre52",
               "name": "Flexi Plan (Ausgrid)",
               "type": "timeOfUse",
               "windows": [
@@ -5731,204 +5770,12 @@
               "feedInTariffPerKWh": 0.03
             },
             {
-              "id": "ene932495mre12",
+              "id": "ene932495mre13",
               "name": "Balance Plan - Third Party Offer (Ausgrid)",
               "type": "flat",
               "flatRatePerKWh": 0.2916,
               "indicative": false,
               "source": "AER Energy Made Easy CDR feed; rates include the plan's guaranteed 12% discount",
-              "feedInTariffPerKWh": 0.03
-            },
-            {
-              "id": "ene360336mre29",
-              "name": "Solar Max (Endeavour)",
-              "type": "flat",
-              "flatRatePerKWh": 0.3372,
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed",
-              "feedInTariffPerKWh": 0.08
-            },
-            {
-              "id": "ene360354mre29",
-              "name": "Solar Max (Endeavour)",
-              "type": "flat",
-              "flatRatePerKWh": 0.3372,
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed",
-              "feedInTariffPerKWh": 0.08
-            },
-            {
-              "id": "ene745439mre14",
-              "name": "Solar Max (Endeavour)",
-              "type": "timeOfUse",
-              "windows": [
-                {
-                  "label": "Summer Peak",
-                  "start": "16:00",
-                  "end": "20:00",
-                  "days": "weekday",
-                  "ratePerKWh": 0.4657
-                },
-                {
-                  "label": "Off-Peak",
-                  "start": "14:00",
-                  "end": "16:00",
-                  "days": "weekday",
-                  "ratePerKWh": 0.3569
-                },
-                {
-                  "label": "Off-Peak",
-                  "start": "20:00",
-                  "end": "10:00",
-                  "days": "weekday",
-                  "ratePerKWh": 0.3569
-                },
-                {
-                  "label": "Off-Peak",
-                  "start": "00:00",
-                  "end": "10:00",
-                  "days": "weekend",
-                  "ratePerKWh": 0.3569
-                },
-                {
-                  "label": "Off-Peak",
-                  "start": "14:00",
-                  "end": "24:00",
-                  "days": "weekend",
-                  "ratePerKWh": 0.3569
-                },
-                {
-                  "label": "Shoulder",
-                  "start": "10:00",
-                  "end": "14:00",
-                  "days": "all",
-                  "ratePerKWh": 0.1235
-                }
-              ],
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed; Summer rates",
-              "feedInTariffPerKWh": 0.08
-            },
-            {
-              "id": "ene379601mre51",
-              "name": "Flexi Plan (Endeavour)",
-              "type": "flat",
-              "flatRatePerKWh": 0.2967,
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed; rates include the plan's guaranteed 12% discount",
-              "feedInTariffPerKWh": 0.03
-            },
-            {
-              "id": "ene745432mre23",
-              "name": "Flexi Plan (Endeavour)",
-              "type": "timeOfUse",
-              "windows": [
-                {
-                  "label": "Summer Peak",
-                  "start": "16:00",
-                  "end": "20:00",
-                  "days": "weekday",
-                  "ratePerKWh": 0.4098
-                },
-                {
-                  "label": "Off-Peak",
-                  "start": "14:00",
-                  "end": "16:00",
-                  "days": "weekday",
-                  "ratePerKWh": 0.3141
-                },
-                {
-                  "label": "Off-Peak",
-                  "start": "20:00",
-                  "end": "10:00",
-                  "days": "weekday",
-                  "ratePerKWh": 0.3141
-                },
-                {
-                  "label": "Off-Peak",
-                  "start": "00:00",
-                  "end": "10:00",
-                  "days": "weekend",
-                  "ratePerKWh": 0.3141
-                },
-                {
-                  "label": "Off-Peak",
-                  "start": "14:00",
-                  "end": "24:00",
-                  "days": "weekend",
-                  "ratePerKWh": 0.3141
-                },
-                {
-                  "label": "Shoulder",
-                  "start": "10:00",
-                  "end": "14:00",
-                  "days": "all",
-                  "ratePerKWh": 0.1087
-                }
-              ],
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed; rates include the plan's guaranteed 12% discount; Summer rates",
-              "feedInTariffPerKWh": 0.03
-            },
-            {
-              "id": "ene477594mre18",
-              "name": "Balance Plan - Connect Now (Endeavour)",
-              "type": "flat",
-              "flatRatePerKWh": 0.3237,
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed; rates include the plan's guaranteed 4% discount",
-              "feedInTariffPerKWh": 0.03
-            },
-            {
-              "id": "ene932493mre11",
-              "name": "Balance Plan - Third Party Offer (Endeavour)",
-              "type": "timeOfUse",
-              "windows": [
-                {
-                  "label": "Summer Peak",
-                  "start": "16:00",
-                  "end": "20:00",
-                  "days": "weekday",
-                  "ratePerKWh": 0.4098
-                },
-                {
-                  "label": "Off-Peak",
-                  "start": "14:00",
-                  "end": "16:00",
-                  "days": "weekday",
-                  "ratePerKWh": 0.3141
-                },
-                {
-                  "label": "Off-Peak",
-                  "start": "20:00",
-                  "end": "10:00",
-                  "days": "weekday",
-                  "ratePerKWh": 0.3141
-                },
-                {
-                  "label": "Off-Peak",
-                  "start": "00:00",
-                  "end": "10:00",
-                  "days": "weekend",
-                  "ratePerKWh": 0.3141
-                },
-                {
-                  "label": "Off-Peak",
-                  "start": "14:00",
-                  "end": "24:00",
-                  "days": "weekend",
-                  "ratePerKWh": 0.3141
-                },
-                {
-                  "label": "Shoulder",
-                  "start": "10:00",
-                  "end": "14:00",
-                  "days": "all",
-                  "ratePerKWh": 0.1087
-                }
-              ],
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed; rates include the plan's guaranteed 12% discount; Summer rates",
               "feedInTariffPerKWh": 0.03
             },
             {
@@ -6114,6 +5961,198 @@
               "indicative": false,
               "source": "AER Energy Made Easy CDR feed",
               "feedInTariffPerKWh": 0.08
+            },
+            {
+              "id": "ene360336mre29",
+              "name": "Solar Max (Endeavour)",
+              "type": "flat",
+              "flatRatePerKWh": 0.3372,
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed",
+              "feedInTariffPerKWh": 0.08
+            },
+            {
+              "id": "ene360354mre29",
+              "name": "Solar Max (Endeavour)",
+              "type": "flat",
+              "flatRatePerKWh": 0.3372,
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed",
+              "feedInTariffPerKWh": 0.08
+            },
+            {
+              "id": "ene745439mre14",
+              "name": "Solar Max (Endeavour)",
+              "type": "timeOfUse",
+              "windows": [
+                {
+                  "label": "Summer Peak",
+                  "start": "16:00",
+                  "end": "20:00",
+                  "days": "weekday",
+                  "ratePerKWh": 0.4657
+                },
+                {
+                  "label": "Off-Peak",
+                  "start": "14:00",
+                  "end": "16:00",
+                  "days": "weekday",
+                  "ratePerKWh": 0.3569
+                },
+                {
+                  "label": "Off-Peak",
+                  "start": "20:00",
+                  "end": "10:00",
+                  "days": "weekday",
+                  "ratePerKWh": 0.3569
+                },
+                {
+                  "label": "Off-Peak",
+                  "start": "00:00",
+                  "end": "10:00",
+                  "days": "weekend",
+                  "ratePerKWh": 0.3569
+                },
+                {
+                  "label": "Off-Peak",
+                  "start": "14:00",
+                  "end": "24:00",
+                  "days": "weekend",
+                  "ratePerKWh": 0.3569
+                },
+                {
+                  "label": "Shoulder",
+                  "start": "10:00",
+                  "end": "14:00",
+                  "days": "all",
+                  "ratePerKWh": 0.1235
+                }
+              ],
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed; Summer rates",
+              "feedInTariffPerKWh": 0.08
+            },
+            {
+              "id": "ene379601mre52",
+              "name": "Flexi Plan (Endeavour)",
+              "type": "flat",
+              "flatRatePerKWh": 0.2967,
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed; rates include the plan's guaranteed 12% discount",
+              "feedInTariffPerKWh": 0.03
+            },
+            {
+              "id": "ene745432mre24",
+              "name": "Flexi Plan (Endeavour)",
+              "type": "timeOfUse",
+              "windows": [
+                {
+                  "label": "Summer Peak",
+                  "start": "16:00",
+                  "end": "20:00",
+                  "days": "weekday",
+                  "ratePerKWh": 0.4098
+                },
+                {
+                  "label": "Off-Peak",
+                  "start": "14:00",
+                  "end": "16:00",
+                  "days": "weekday",
+                  "ratePerKWh": 0.3141
+                },
+                {
+                  "label": "Off-Peak",
+                  "start": "20:00",
+                  "end": "10:00",
+                  "days": "weekday",
+                  "ratePerKWh": 0.3141
+                },
+                {
+                  "label": "Off-Peak",
+                  "start": "00:00",
+                  "end": "10:00",
+                  "days": "weekend",
+                  "ratePerKWh": 0.3141
+                },
+                {
+                  "label": "Off-Peak",
+                  "start": "14:00",
+                  "end": "24:00",
+                  "days": "weekend",
+                  "ratePerKWh": 0.3141
+                },
+                {
+                  "label": "Shoulder",
+                  "start": "10:00",
+                  "end": "14:00",
+                  "days": "all",
+                  "ratePerKWh": 0.1087
+                }
+              ],
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed; rates include the plan's guaranteed 12% discount; Summer rates",
+              "feedInTariffPerKWh": 0.03
+            },
+            {
+              "id": "ene477594mre18",
+              "name": "Balance Plan - Connect Now (Endeavour)",
+              "type": "flat",
+              "flatRatePerKWh": 0.3237,
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed; rates include the plan's guaranteed 4% discount",
+              "feedInTariffPerKWh": 0.03
+            },
+            {
+              "id": "ene932493mre12",
+              "name": "Balance Plan - Third Party Offer (Endeavour)",
+              "type": "timeOfUse",
+              "windows": [
+                {
+                  "label": "Summer Peak",
+                  "start": "16:00",
+                  "end": "20:00",
+                  "days": "weekday",
+                  "ratePerKWh": 0.4098
+                },
+                {
+                  "label": "Off-Peak",
+                  "start": "14:00",
+                  "end": "16:00",
+                  "days": "weekday",
+                  "ratePerKWh": 0.3141
+                },
+                {
+                  "label": "Off-Peak",
+                  "start": "20:00",
+                  "end": "10:00",
+                  "days": "weekday",
+                  "ratePerKWh": 0.3141
+                },
+                {
+                  "label": "Off-Peak",
+                  "start": "00:00",
+                  "end": "10:00",
+                  "days": "weekend",
+                  "ratePerKWh": 0.3141
+                },
+                {
+                  "label": "Off-Peak",
+                  "start": "14:00",
+                  "end": "24:00",
+                  "days": "weekend",
+                  "ratePerKWh": 0.3141
+                },
+                {
+                  "label": "Shoulder",
+                  "start": "10:00",
+                  "end": "14:00",
+                  "days": "all",
+                  "ratePerKWh": 0.1087
+                }
+              ],
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed; rates include the plan's guaranteed 12% discount; Summer rates",
+              "feedInTariffPerKWh": 0.03
             }
           ]
         },
@@ -6414,6 +6453,77 @@
           "name": "Flipped Energy",
           "plans": [
             {
+              "id": "fea1221400mre1",
+              "name": "Freedom Switched On 2.3! (Endeavour)",
+              "type": "timeOfUse",
+              "windows": [
+                {
+                  "label": "Day",
+                  "start": "08:00",
+                  "end": "16:00",
+                  "days": "all",
+                  "ratePerKWh": 0.198
+                },
+                {
+                  "label": "Evening",
+                  "start": "16:00",
+                  "end": "20:00",
+                  "days": "all",
+                  "ratePerKWh": 0.407
+                },
+                {
+                  "label": "Overnight",
+                  "start": "20:00",
+                  "end": "08:00",
+                  "days": "all",
+                  "ratePerKWh": 0.308
+                }
+              ],
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed",
+              "feedInTariffPerKWh": 0.02
+            },
+            {
+              "id": "fea1161683mre2",
+              "name": "Anytime Switched On 2.3! (Endeavour)",
+              "type": "flat",
+              "flatRatePerKWh": 0.2772,
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed",
+              "feedInTariffPerKWh": 0.02
+            },
+            {
+              "id": "fea1221403mre1",
+              "name": "Freedom Switched On 2.3! Controlled Load (Endeavour)",
+              "type": "timeOfUse",
+              "windows": [
+                {
+                  "label": "Day",
+                  "start": "08:00",
+                  "end": "16:00",
+                  "days": "all",
+                  "ratePerKWh": 0.198
+                },
+                {
+                  "label": "Evening",
+                  "start": "16:00",
+                  "end": "20:00",
+                  "days": "all",
+                  "ratePerKWh": 0.396
+                },
+                {
+                  "label": "Overnight",
+                  "start": "20:00",
+                  "end": "08:00",
+                  "days": "all",
+                  "ratePerKWh": 0.286
+                }
+              ],
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed",
+              "feedInTariffPerKWh": 0.02
+            },
+            {
               "id": "fea1174526mre1",
               "name": "Freedom Switched On 2.3! (Ausgrid)",
               "type": "timeOfUse",
@@ -6554,77 +6664,6 @@
               "indicative": false,
               "source": "AER Energy Made Easy CDR feed",
               "feedInTariffPerKWh": 0.02
-            },
-            {
-              "id": "fea1154593mre2",
-              "name": "Freedom Switched On 2.2! (Endeavour)",
-              "type": "timeOfUse",
-              "windows": [
-                {
-                  "label": "Day",
-                  "start": "08:00",
-                  "end": "16:00",
-                  "days": "all",
-                  "ratePerKWh": 0.177
-                },
-                {
-                  "label": "Evening",
-                  "start": "16:00",
-                  "end": "20:00",
-                  "days": "all",
-                  "ratePerKWh": 0.5217
-                },
-                {
-                  "label": "Overnight",
-                  "start": "20:00",
-                  "end": "08:00",
-                  "days": "all",
-                  "ratePerKWh": 0.3228
-                }
-              ],
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed",
-              "feedInTariffPerKWh": 0.02
-            },
-            {
-              "id": "fea1161683mre2",
-              "name": "Anytime Switched On 2.3! (Endeavour)",
-              "type": "flat",
-              "flatRatePerKWh": 0.2772,
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed",
-              "feedInTariffPerKWh": 0.02
-            },
-            {
-              "id": "fea1154606mre2",
-              "name": "Freedom Switched On 2.2! Controlled Load (Endeavour)",
-              "type": "timeOfUse",
-              "windows": [
-                {
-                  "label": "Day",
-                  "start": "08:00",
-                  "end": "16:00",
-                  "days": "all",
-                  "ratePerKWh": 0.1682
-                },
-                {
-                  "label": "Evening",
-                  "start": "16:00",
-                  "end": "20:00",
-                  "days": "all",
-                  "ratePerKWh": 0.5127
-                },
-                {
-                  "label": "Overnight",
-                  "start": "20:00",
-                  "end": "08:00",
-                  "days": "all",
-                  "ratePerKWh": 0.3139
-                }
-              ],
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed",
-              "feedInTariffPerKWh": 0.02
             }
           ]
         },
@@ -6671,57 +6710,10 @@
               "feedInTariffPerKWh": 0.02
             },
             {
-              "id": "fp11199053mre1",
+              "id": "fp11199053mre2",
               "name": "Happy Hour Battery+Solar+EV: Variable Prices (estimate) (Essential)",
               "type": "flat",
               "flatRatePerKWh": 0.3443,
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed"
-            },
-            {
-              "id": "fp11199367mre1",
-              "name": "4Free Battery + Solar + EV: Variable Prices (estimate) (Endeavour)",
-              "type": "timeOfUse",
-              "windows": [
-                {
-                  "label": "4Free Window",
-                  "start": "11:00",
-                  "end": "15:00",
-                  "days": "all",
-                  "ratePerKWh": 0.0
-                },
-                {
-                  "label": "All Other Times",
-                  "start": "00:00",
-                  "end": "11:00",
-                  "days": "all",
-                  "ratePerKWh": 0.337
-                },
-                {
-                  "label": "All Other Times",
-                  "start": "15:00",
-                  "end": "24:00",
-                  "days": "all",
-                  "ratePerKWh": 0.337
-                }
-              ],
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed"
-            },
-            {
-              "id": "fp11199009mre1",
-              "name": "Flow Home Battery+Solar+EV: Variable Prices (estimate) (Endeavour)",
-              "type": "flat",
-              "flatRatePerKWh": 0.2396,
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed",
-              "feedInTariffPerKWh": 0.02
-            },
-            {
-              "id": "fp11199051mre1",
-              "name": "Happy Hour Battery+Solar+EV: Variable Prices (estimate) (Endeavour)",
-              "type": "flat",
-              "flatRatePerKWh": 0.337,
               "indicative": false,
               "source": "AER Energy Made Easy CDR feed"
             },
@@ -6765,10 +6757,57 @@
               "feedInTariffPerKWh": 0.02
             },
             {
-              "id": "fp11199049mre1",
+              "id": "fp11199049mre2",
               "name": "Happy Hour Battery+Solar+EV: Variable Prices (estimate) (Ausgrid)",
               "type": "flat",
               "flatRatePerKWh": 0.3218,
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed"
+            },
+            {
+              "id": "fp11199367mre1",
+              "name": "4Free Battery + Solar + EV: Variable Prices (estimate) (Endeavour)",
+              "type": "timeOfUse",
+              "windows": [
+                {
+                  "label": "4Free Window",
+                  "start": "11:00",
+                  "end": "15:00",
+                  "days": "all",
+                  "ratePerKWh": 0.0
+                },
+                {
+                  "label": "All Other Times",
+                  "start": "00:00",
+                  "end": "11:00",
+                  "days": "all",
+                  "ratePerKWh": 0.337
+                },
+                {
+                  "label": "All Other Times",
+                  "start": "15:00",
+                  "end": "24:00",
+                  "days": "all",
+                  "ratePerKWh": 0.337
+                }
+              ],
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed"
+            },
+            {
+              "id": "fp11199009mre1",
+              "name": "Flow Home Battery+Solar+EV: Variable Prices (estimate) (Endeavour)",
+              "type": "flat",
+              "flatRatePerKWh": 0.2396,
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed",
+              "feedInTariffPerKWh": 0.02
+            },
+            {
+              "id": "fp11199051mre2",
+              "name": "Happy Hour Battery+Solar+EV: Variable Prices (estimate) (Endeavour)",
+              "type": "flat",
+              "flatRatePerKWh": 0.337,
               "indicative": false,
               "source": "AER Energy Made Easy CDR feed"
             }
@@ -6942,147 +6981,7 @@
           "name": "GloBird Energy",
           "plans": [
             {
-              "id": "glo1202257mre1",
-              "name": "EASYEV Residential (Flexible Rate)-Ausgrid",
-              "type": "timeOfUse",
-              "windows": [
-                {
-                  "label": "Peak Usage",
-                  "start": "16:00",
-                  "end": "23:00",
-                  "days": "all",
-                  "ratePerKWh": 0.484
-                },
-                {
-                  "label": "Off Peak Usage",
-                  "start": "11:00",
-                  "end": "14:00",
-                  "days": "all",
-                  "ratePerKWh": 0.06
-                },
-                {
-                  "label": "Off Peak Usage",
-                  "start": "00:00",
-                  "end": "06:00",
-                  "days": "all",
-                  "ratePerKWh": 0.06
-                },
-                {
-                  "label": "Shoulder Usage",
-                  "start": "06:00",
-                  "end": "11:00",
-                  "days": "all",
-                  "ratePerKWh": 0.253
-                },
-                {
-                  "label": "Shoulder Usage",
-                  "start": "14:00",
-                  "end": "16:00",
-                  "days": "all",
-                  "ratePerKWh": 0.253
-                },
-                {
-                  "label": "Shoulder Usage",
-                  "start": "23:00",
-                  "end": "24:00",
-                  "days": "all",
-                  "ratePerKWh": 0.253
-                }
-              ],
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed"
-            },
-            {
-              "id": "glo1215750mre1",
-              "name": "FOUR4FREE Residential (Flexible Rate)-Ausgrid",
-              "type": "timeOfUse",
-              "windows": [
-                {
-                  "label": "Peak Usage",
-                  "start": "16:00",
-                  "end": "23:00",
-                  "days": "all",
-                  "ratePerKWh": 0.462
-                },
-                {
-                  "label": "Off Peak Usage",
-                  "start": "11:00",
-                  "end": "15:00",
-                  "days": "all",
-                  "ratePerKWh": 0.0
-                },
-                {
-                  "label": "Shoulder Usage",
-                  "start": "15:00",
-                  "end": "16:00",
-                  "days": "all",
-                  "ratePerKWh": 0.319
-                },
-                {
-                  "label": "Shoulder Usage",
-                  "start": "23:00",
-                  "end": "24:00",
-                  "days": "all",
-                  "ratePerKWh": 0.319
-                },
-                {
-                  "label": "Shoulder Usage",
-                  "start": "00:00",
-                  "end": "11:00",
-                  "days": "all",
-                  "ratePerKWh": 0.319
-                }
-              ],
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed"
-            },
-            {
-              "id": "glo1176082mre2",
-              "name": "FREELUNCH Resi (Flexible Rate)-Ausgrid",
-              "type": "timeOfUse",
-              "windows": [
-                {
-                  "label": "Peak Usage",
-                  "start": "15:00",
-                  "end": "21:00",
-                  "days": "all",
-                  "ratePerKWh": 0.6372
-                },
-                {
-                  "label": "Off Peak Usage",
-                  "start": "21:00",
-                  "end": "24:00",
-                  "days": "all",
-                  "ratePerKWh": 0.2756
-                },
-                {
-                  "label": "Off Peak Usage",
-                  "start": "00:00",
-                  "end": "11:00",
-                  "days": "all",
-                  "ratePerKWh": 0.2756
-                },
-                {
-                  "label": "Off Peak Usage",
-                  "start": "14:00",
-                  "end": "15:00",
-                  "days": "all",
-                  "ratePerKWh": 0.2756
-                },
-                {
-                  "label": "Solar Share Free",
-                  "start": "11:00",
-                  "end": "14:00",
-                  "days": "all",
-                  "ratePerKWh": 0.0
-                }
-              ],
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed; November to March rates",
-              "feedInTariffPerKWh": 0.0
-            },
-            {
-              "id": "glo1202263mre1",
+              "id": "glo1221658mre1",
               "name": "EASYEV Residential (Flexible Rate)-Essential",
               "type": "timeOfUse",
               "windows": [
@@ -7091,49 +6990,49 @@
                   "start": "16:00",
                   "end": "23:00",
                   "days": "all",
-                  "ratePerKWh": 0.473
+                  "ratePerKWh": 0.616
                 },
                 {
                   "label": "Off Peak Usage",
                   "start": "11:00",
-                  "end": "14:00",
+                  "end": "15:00",
                   "days": "all",
-                  "ratePerKWh": 0.06
+                  "ratePerKWh": 0.08
                 },
                 {
                   "label": "Off Peak Usage",
-                  "start": "00:00",
-                  "end": "06:00",
+                  "start": "01:00",
+                  "end": "05:00",
                   "days": "all",
-                  "ratePerKWh": 0.06
+                  "ratePerKWh": 0.08
                 },
                 {
                   "label": "Shoulder Usage",
-                  "start": "06:00",
-                  "end": "11:00",
-                  "days": "all",
-                  "ratePerKWh": 0.33
-                },
-                {
-                  "label": "Shoulder Usage",
-                  "start": "14:00",
+                  "start": "15:00",
                   "end": "16:00",
                   "days": "all",
-                  "ratePerKWh": 0.33
+                  "ratePerKWh": 0.473
                 },
                 {
                   "label": "Shoulder Usage",
                   "start": "23:00",
-                  "end": "24:00",
+                  "end": "01:00",
                   "days": "all",
-                  "ratePerKWh": 0.33
+                  "ratePerKWh": 0.473
+                },
+                {
+                  "label": "Shoulder Usage",
+                  "start": "05:00",
+                  "end": "11:00",
+                  "days": "all",
+                  "ratePerKWh": 0.473
                 }
               ],
               "indicative": false,
               "source": "AER Energy Made Easy CDR feed"
             },
             {
-              "id": "glo1215756mre1",
+              "id": "glo1221668mre1",
               "name": "FOUR4FREE Residential (Flexible Rate)-Essential",
               "type": "timeOfUse",
               "windows": [
@@ -7142,7 +7041,7 @@
                   "start": "16:00",
                   "end": "23:00",
                   "days": "all",
-                  "ratePerKWh": 0.451
+                  "ratePerKWh": 0.594
                 },
                 {
                   "label": "Off Peak Usage",
@@ -7156,21 +7055,21 @@
                   "start": "15:00",
                   "end": "16:00",
                   "days": "all",
-                  "ratePerKWh": 0.308
+                  "ratePerKWh": 0.418
                 },
                 {
                   "label": "Shoulder Usage",
                   "start": "23:00",
                   "end": "24:00",
                   "days": "all",
-                  "ratePerKWh": 0.308
+                  "ratePerKWh": 0.418
                 },
                 {
                   "label": "Shoulder Usage",
                   "start": "00:00",
                   "end": "11:00",
                   "days": "all",
-                  "ratePerKWh": 0.308
+                  "ratePerKWh": 0.418
                 }
               ],
               "indicative": false,
@@ -7236,8 +7135,8 @@
               "feedInTariffPerKWh": 0.0
             },
             {
-              "id": "glo1202259mre1",
-              "name": "EASYEV Residential (Flexible Rate)-Endeavour",
+              "id": "glo1221652mre1",
+              "name": "EASYEV Residential (Flexible Rate)-Ausgrid",
               "type": "timeOfUse",
               "windows": [
                 {
@@ -7245,50 +7144,50 @@
                   "start": "16:00",
                   "end": "23:00",
                   "days": "all",
-                  "ratePerKWh": 0.473
+                  "ratePerKWh": 0.594
                 },
                 {
                   "label": "Off Peak Usage",
                   "start": "11:00",
-                  "end": "14:00",
+                  "end": "15:00",
                   "days": "all",
-                  "ratePerKWh": 0.06
+                  "ratePerKWh": 0.08
                 },
                 {
                   "label": "Off Peak Usage",
-                  "start": "00:00",
-                  "end": "06:00",
+                  "start": "01:00",
+                  "end": "05:00",
                   "days": "all",
-                  "ratePerKWh": 0.06
+                  "ratePerKWh": 0.08
                 },
                 {
                   "label": "Shoulder Usage",
-                  "start": "06:00",
-                  "end": "11:00",
-                  "days": "all",
-                  "ratePerKWh": 0.308
-                },
-                {
-                  "label": "Shoulder Usage",
-                  "start": "14:00",
+                  "start": "15:00",
                   "end": "16:00",
                   "days": "all",
-                  "ratePerKWh": 0.308
+                  "ratePerKWh": 0.385
                 },
                 {
                   "label": "Shoulder Usage",
                   "start": "23:00",
-                  "end": "24:00",
+                  "end": "01:00",
                   "days": "all",
-                  "ratePerKWh": 0.308
+                  "ratePerKWh": 0.385
+                },
+                {
+                  "label": "Shoulder Usage",
+                  "start": "05:00",
+                  "end": "11:00",
+                  "days": "all",
+                  "ratePerKWh": 0.385
                 }
               ],
               "indicative": false,
               "source": "AER Energy Made Easy CDR feed"
             },
             {
-              "id": "glo1215752mre1",
-              "name": "FOUR4FREE Residential (Flexible Rate)-Endeavour",
+              "id": "glo1221662mre1",
+              "name": "FOUR4FREE Residential (Flexible Rate)-Ausgrid",
               "type": "timeOfUse",
               "windows": [
                 {
@@ -7296,7 +7195,7 @@
                   "start": "16:00",
                   "end": "23:00",
                   "days": "all",
-                  "ratePerKWh": 0.451
+                  "ratePerKWh": 0.561
                 },
                 {
                   "label": "Off Peak Usage",
@@ -7310,21 +7209,161 @@
                   "start": "15:00",
                   "end": "16:00",
                   "days": "all",
-                  "ratePerKWh": 0.319
+                  "ratePerKWh": 0.374
                 },
                 {
                   "label": "Shoulder Usage",
                   "start": "23:00",
                   "end": "24:00",
                   "days": "all",
-                  "ratePerKWh": 0.319
+                  "ratePerKWh": 0.374
                 },
                 {
                   "label": "Shoulder Usage",
                   "start": "00:00",
                   "end": "11:00",
                   "days": "all",
-                  "ratePerKWh": 0.319
+                  "ratePerKWh": 0.374
+                }
+              ],
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed"
+            },
+            {
+              "id": "glo1176082mre2",
+              "name": "FREELUNCH Resi (Flexible Rate)-Ausgrid",
+              "type": "timeOfUse",
+              "windows": [
+                {
+                  "label": "Peak Usage",
+                  "start": "15:00",
+                  "end": "21:00",
+                  "days": "all",
+                  "ratePerKWh": 0.6372
+                },
+                {
+                  "label": "Off Peak Usage",
+                  "start": "21:00",
+                  "end": "24:00",
+                  "days": "all",
+                  "ratePerKWh": 0.2756
+                },
+                {
+                  "label": "Off Peak Usage",
+                  "start": "00:00",
+                  "end": "11:00",
+                  "days": "all",
+                  "ratePerKWh": 0.2756
+                },
+                {
+                  "label": "Off Peak Usage",
+                  "start": "14:00",
+                  "end": "15:00",
+                  "days": "all",
+                  "ratePerKWh": 0.2756
+                },
+                {
+                  "label": "Solar Share Free",
+                  "start": "11:00",
+                  "end": "14:00",
+                  "days": "all",
+                  "ratePerKWh": 0.0
+                }
+              ],
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed; November to March rates",
+              "feedInTariffPerKWh": 0.0
+            },
+            {
+              "id": "glo1221654mre1",
+              "name": "EASYEV Residential (Flexible Rate)-Endeavour",
+              "type": "timeOfUse",
+              "windows": [
+                {
+                  "label": "Peak Usage",
+                  "start": "16:00",
+                  "end": "23:00",
+                  "days": "all",
+                  "ratePerKWh": 0.561
+                },
+                {
+                  "label": "Off Peak Usage",
+                  "start": "11:00",
+                  "end": "15:00",
+                  "days": "all",
+                  "ratePerKWh": 0.08
+                },
+                {
+                  "label": "Off Peak Usage",
+                  "start": "01:00",
+                  "end": "05:00",
+                  "days": "all",
+                  "ratePerKWh": 0.08
+                },
+                {
+                  "label": "Shoulder Usage",
+                  "start": "15:00",
+                  "end": "16:00",
+                  "days": "all",
+                  "ratePerKWh": 0.429
+                },
+                {
+                  "label": "Shoulder Usage",
+                  "start": "23:00",
+                  "end": "01:00",
+                  "days": "all",
+                  "ratePerKWh": 0.429
+                },
+                {
+                  "label": "Shoulder Usage",
+                  "start": "05:00",
+                  "end": "11:00",
+                  "days": "all",
+                  "ratePerKWh": 0.429
+                }
+              ],
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed"
+            },
+            {
+              "id": "glo1221664mre1",
+              "name": "FOUR4FREE Residential (Flexible Rate)-Endeavour",
+              "type": "timeOfUse",
+              "windows": [
+                {
+                  "label": "Peak Usage",
+                  "start": "16:00",
+                  "end": "23:00",
+                  "days": "all",
+                  "ratePerKWh": 0.539
+                },
+                {
+                  "label": "Off Peak Usage",
+                  "start": "11:00",
+                  "end": "15:00",
+                  "days": "all",
+                  "ratePerKWh": 0.0
+                },
+                {
+                  "label": "Shoulder Usage",
+                  "start": "15:00",
+                  "end": "16:00",
+                  "days": "all",
+                  "ratePerKWh": 0.385
+                },
+                {
+                  "label": "Shoulder Usage",
+                  "start": "23:00",
+                  "end": "24:00",
+                  "days": "all",
+                  "ratePerKWh": 0.385
+                },
+                {
+                  "label": "Shoulder Usage",
+                  "start": "00:00",
+                  "end": "11:00",
+                  "days": "all",
+                  "ratePerKWh": 0.385
                 }
               ],
               "indicative": false,
@@ -7733,95 +7772,13 @@
           "name": "Momentum Energy",
           "plans": [
             {
-              "id": "mom1162811mre2",
-              "name": "Bill Boss Electricity (Ausgrid)",
+              "id": "mom1220805mre1",
+              "name": "Solar Surplus (Essential)",
               "type": "flat",
-              "flatRatePerKWh": 0.3311,
+              "flatRatePerKWh": 0.3501,
               "indicative": false,
               "source": "AER Energy Made Easy CDR feed",
-              "feedInTariffPerKWh": 0.03
-            },
-            {
-              "id": "mom1173805mbe1",
-              "name": "Busy Business (Ausgrid)",
-              "type": "flat",
-              "flatRatePerKWh": 0.2728,
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed",
-              "feedInTariffPerKWh": 0.03
-            },
-            {
-              "id": "mom1173819mbe1",
-              "name": "Busy Business (Ausgrid)",
-              "type": "timeOfUse",
-              "windows": [
-                {
-                  "label": "Peak",
-                  "start": "15:00",
-                  "end": "21:00",
-                  "days": "weekday",
-                  "ratePerKWh": 0.616
-                },
-                {
-                  "label": "Off-Peak",
-                  "start": "21:00",
-                  "end": "15:00",
-                  "days": "weekday",
-                  "ratePerKWh": 0.2134
-                },
-                {
-                  "label": "Off-Peak",
-                  "start": "00:00",
-                  "end": "24:00",
-                  "days": "weekend",
-                  "ratePerKWh": 0.2134
-                }
-              ],
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed; Time of Use Tariff Period rates",
-              "feedInTariffPerKWh": 0.03
-            },
-            {
-              "id": "mom1173867mre1",
-              "name": "Home Comfort Electricity (Ausgrid)",
-              "type": "flat",
-              "flatRatePerKWh": 0.2805,
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed",
-              "feedInTariffPerKWh": 0.03
-            },
-            {
-              "id": "mom1173876mre1",
-              "name": "Home Comfort Electricity (Ausgrid)",
-              "type": "timeOfUse",
-              "windows": [
-                {
-                  "label": "Peak",
-                  "start": "15:00",
-                  "end": "21:00",
-                  "days": "all",
-                  "ratePerKWh": 0.2706
-                },
-                {
-                  "label": "Off-Peak",
-                  "start": "21:00",
-                  "end": "15:00",
-                  "days": "all",
-                  "ratePerKWh": 0.2706
-                }
-              ],
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed; Time of Use Tariff Period rates",
-              "feedInTariffPerKWh": 0.03
-            },
-            {
-              "id": "mom1163195mre2",
-              "name": "Warm Welcome (Ausgrid)",
-              "type": "flat",
-              "flatRatePerKWh": 0.2805,
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed",
-              "feedInTariffPerKWh": 0.03
+              "feedInTariffPerKWh": 0.1
             },
             {
               "id": "mom1162867mre2",
@@ -8016,6 +7973,15 @@
               "feedInTariffPerKWh": 0.03
             },
             {
+              "id": "mom1220777mre1",
+              "name": "Solar Surplus (Endeavour)",
+              "type": "flat",
+              "flatRatePerKWh": 0.3373,
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed",
+              "feedInTariffPerKWh": 0.1
+            },
+            {
               "id": "mom1162839mre2",
               "name": "Bill Boss Electricity (Endeavour)",
               "type": "flat",
@@ -8122,6 +8088,106 @@
               "name": "Suit Yourself Electricity (Endeavour)",
               "type": "flat",
               "flatRatePerKWh": 0.3377,
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed",
+              "feedInTariffPerKWh": 0.03
+            },
+            {
+              "id": "mom1220761mre1",
+              "name": "Solar Surplus (Ausgrid)",
+              "type": "flat",
+              "flatRatePerKWh": 0.3314,
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed",
+              "feedInTariffPerKWh": 0.1
+            },
+            {
+              "id": "mom1162811mre2",
+              "name": "Bill Boss Electricity (Ausgrid)",
+              "type": "flat",
+              "flatRatePerKWh": 0.3311,
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed",
+              "feedInTariffPerKWh": 0.03
+            },
+            {
+              "id": "mom1173805mbe1",
+              "name": "Busy Business (Ausgrid)",
+              "type": "flat",
+              "flatRatePerKWh": 0.2728,
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed",
+              "feedInTariffPerKWh": 0.03
+            },
+            {
+              "id": "mom1173819mbe1",
+              "name": "Busy Business (Ausgrid)",
+              "type": "timeOfUse",
+              "windows": [
+                {
+                  "label": "Peak",
+                  "start": "15:00",
+                  "end": "21:00",
+                  "days": "weekday",
+                  "ratePerKWh": 0.616
+                },
+                {
+                  "label": "Off-Peak",
+                  "start": "21:00",
+                  "end": "15:00",
+                  "days": "weekday",
+                  "ratePerKWh": 0.2134
+                },
+                {
+                  "label": "Off-Peak",
+                  "start": "00:00",
+                  "end": "24:00",
+                  "days": "weekend",
+                  "ratePerKWh": 0.2134
+                }
+              ],
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed; Time of Use Tariff Period rates",
+              "feedInTariffPerKWh": 0.03
+            },
+            {
+              "id": "mom1173867mre1",
+              "name": "Home Comfort Electricity (Ausgrid)",
+              "type": "flat",
+              "flatRatePerKWh": 0.2805,
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed",
+              "feedInTariffPerKWh": 0.03
+            },
+            {
+              "id": "mom1173876mre1",
+              "name": "Home Comfort Electricity (Ausgrid)",
+              "type": "timeOfUse",
+              "windows": [
+                {
+                  "label": "Peak",
+                  "start": "15:00",
+                  "end": "21:00",
+                  "days": "all",
+                  "ratePerKWh": 0.2706
+                },
+                {
+                  "label": "Off-Peak",
+                  "start": "21:00",
+                  "end": "15:00",
+                  "days": "all",
+                  "ratePerKWh": 0.2706
+                }
+              ],
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed; Time of Use Tariff Period rates",
+              "feedInTariffPerKWh": 0.03
+            },
+            {
+              "id": "mom1163195mre2",
+              "name": "Warm Welcome (Ausgrid)",
+              "type": "flat",
+              "flatRatePerKWh": 0.2805,
               "indicative": false,
               "source": "AER Energy Made Easy CDR feed",
               "feedInTariffPerKWh": 0.03
@@ -11624,6 +11690,134 @@
               "source": "alintaenergy.com.au HomeEV page, checked 8 Aug 2026: 8c/kWh 12am-6am is published and VERIFIED ('just 8c/kWh from 12am to 6am'). Day rates and the official state list are postcode-gated - the day figure here is an indicative estimate, correct against your bill. Proof of EV ownership and a smart meter required; reasonable use policy applies to the 8c window."
             },
             {
+              "id": "ali765431mr",
+              "name": "SolarBalance Now - Single Rate (CitiPower)",
+              "type": "flat",
+              "flatRatePerKWh": 0.2415,
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed",
+              "feedInTariffPerKWh": 0.0004
+            },
+            {
+              "id": "ali765419mr",
+              "name": "SolarBalance Now - Time of Use (Interval) (CitiPower)",
+              "type": "timeOfUse",
+              "windows": [
+                {
+                  "label": "Peak",
+                  "start": "16:00",
+                  "end": "21:00",
+                  "days": "all",
+                  "ratePerKWh": 0.3563
+                },
+                {
+                  "label": "Shoulder",
+                  "start": "00:00",
+                  "end": "11:00",
+                  "days": "all",
+                  "ratePerKWh": 0.1969
+                },
+                {
+                  "label": "Shoulder",
+                  "start": "21:00",
+                  "end": "00:00",
+                  "days": "all",
+                  "ratePerKWh": 0.1969
+                },
+                {
+                  "label": "Off-peak",
+                  "start": "11:00",
+                  "end": "16:00",
+                  "days": "all",
+                  "ratePerKWh": 0.1543
+                }
+              ],
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed",
+              "feedInTariffPerKWh": 0.0004
+            },
+            {
+              "id": "ali815318mr",
+              "name": "SolarBalance Ready - Single Rate (CitiPower)",
+              "type": "flat",
+              "flatRatePerKWh": 0.2336,
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed"
+            },
+            {
+              "id": "ali789464mr",
+              "name": "HomeDeal Next - Single Rate (CitiPower)",
+              "type": "flat",
+              "flatRatePerKWh": 0.2077,
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed",
+              "feedInTariffPerKWh": 0.0004
+            },
+            {
+              "id": "ali765437mr",
+              "name": "SolarBalance Now - Single Rate (United Energy)",
+              "type": "flat",
+              "flatRatePerKWh": 0.2543,
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed",
+              "feedInTariffPerKWh": 0.0004
+            },
+            {
+              "id": "ali765422mr",
+              "name": "SolarBalance Now - Time of Use (Interval) (United Energy)",
+              "type": "timeOfUse",
+              "windows": [
+                {
+                  "label": "Peak",
+                  "start": "16:00",
+                  "end": "21:00",
+                  "days": "all",
+                  "ratePerKWh": 0.375
+                },
+                {
+                  "label": "Shoulder",
+                  "start": "00:00",
+                  "end": "11:00",
+                  "days": "all",
+                  "ratePerKWh": 0.2059
+                },
+                {
+                  "label": "Shoulder",
+                  "start": "21:00",
+                  "end": "00:00",
+                  "days": "all",
+                  "ratePerKWh": 0.2059
+                },
+                {
+                  "label": "Off-peak",
+                  "start": "11:00",
+                  "end": "16:00",
+                  "days": "all",
+                  "ratePerKWh": 0.1605
+                }
+              ],
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed",
+              "feedInTariffPerKWh": 0.0004
+            },
+            {
+              "id": "ali815324mr",
+              "name": "SolarBalance Ready - Single Rate (United Energy)",
+              "type": "flat",
+              "flatRatePerKWh": 0.2462,
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed"
+            },
+            {
+              "id": "ali789470mr",
+              "name": "HomeDeal Next - Single Rate (United Energy)",
+              "type": "flat",
+              "flatRatePerKWh": 0.2188,
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed",
+              "feedInTariffPerKWh": 0.0004
+            },
+            {
               "id": "ali765435mr",
               "name": "SolarBalance Now - Single Rate (Powercor)",
               "type": "flat",
@@ -11832,134 +12026,6 @@
                   "ratePerKWh": 0.1636
                 }
               ],
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed",
-              "feedInTariffPerKWh": 0.0004
-            },
-            {
-              "id": "ali765431mr",
-              "name": "SolarBalance Now - Single Rate (CitiPower)",
-              "type": "flat",
-              "flatRatePerKWh": 0.2415,
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed",
-              "feedInTariffPerKWh": 0.0004
-            },
-            {
-              "id": "ali765419mr",
-              "name": "SolarBalance Now - Time of Use (Interval) (CitiPower)",
-              "type": "timeOfUse",
-              "windows": [
-                {
-                  "label": "Peak",
-                  "start": "16:00",
-                  "end": "21:00",
-                  "days": "all",
-                  "ratePerKWh": 0.3563
-                },
-                {
-                  "label": "Shoulder",
-                  "start": "00:00",
-                  "end": "11:00",
-                  "days": "all",
-                  "ratePerKWh": 0.1969
-                },
-                {
-                  "label": "Shoulder",
-                  "start": "21:00",
-                  "end": "00:00",
-                  "days": "all",
-                  "ratePerKWh": 0.1969
-                },
-                {
-                  "label": "Off-peak",
-                  "start": "11:00",
-                  "end": "16:00",
-                  "days": "all",
-                  "ratePerKWh": 0.1543
-                }
-              ],
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed",
-              "feedInTariffPerKWh": 0.0004
-            },
-            {
-              "id": "ali815318mr",
-              "name": "SolarBalance Ready - Single Rate (CitiPower)",
-              "type": "flat",
-              "flatRatePerKWh": 0.2336,
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed"
-            },
-            {
-              "id": "ali789464mr",
-              "name": "HomeDeal Next - Single Rate (CitiPower)",
-              "type": "flat",
-              "flatRatePerKWh": 0.2077,
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed",
-              "feedInTariffPerKWh": 0.0004
-            },
-            {
-              "id": "ali765437mr",
-              "name": "SolarBalance Now - Single Rate (United Energy)",
-              "type": "flat",
-              "flatRatePerKWh": 0.2543,
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed",
-              "feedInTariffPerKWh": 0.0004
-            },
-            {
-              "id": "ali765422mr",
-              "name": "SolarBalance Now - Time of Use (Interval) (United Energy)",
-              "type": "timeOfUse",
-              "windows": [
-                {
-                  "label": "Peak",
-                  "start": "16:00",
-                  "end": "21:00",
-                  "days": "all",
-                  "ratePerKWh": 0.375
-                },
-                {
-                  "label": "Shoulder",
-                  "start": "00:00",
-                  "end": "11:00",
-                  "days": "all",
-                  "ratePerKWh": 0.2059
-                },
-                {
-                  "label": "Shoulder",
-                  "start": "21:00",
-                  "end": "00:00",
-                  "days": "all",
-                  "ratePerKWh": 0.2059
-                },
-                {
-                  "label": "Off-peak",
-                  "start": "11:00",
-                  "end": "16:00",
-                  "days": "all",
-                  "ratePerKWh": 0.1605
-                }
-              ],
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed",
-              "feedInTariffPerKWh": 0.0004
-            },
-            {
-              "id": "ali815324mr",
-              "name": "SolarBalance Ready - Single Rate (United Energy)",
-              "type": "flat",
-              "flatRatePerKWh": 0.2462,
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed"
-            },
-            {
-              "id": "ali789470mr",
-              "name": "HomeDeal Next - Single Rate (United Energy)",
-              "type": "flat",
-              "flatRatePerKWh": 0.2188,
               "indicative": false,
               "source": "AER Energy Made Easy CDR feed",
               "feedInTariffPerKWh": 0.0004
@@ -13506,17 +13572,17 @@
           "name": "EnergyAustralia",
           "plans": [
             {
-              "id": "tru796514mr",
-              "name": "Solar Max - Peak Only (United Energy)",
+              "id": "tru796410mr",
+              "name": "Solar Max - Peak Only (Powercor)",
               "type": "flat",
-              "flatRatePerKWh": 0.2735,
+              "flatRatePerKWh": 0.2822,
               "indicative": false,
               "source": "AER Energy Made Easy CDR feed",
               "feedInTariffPerKWh": 0.08
             },
             {
-              "id": "tru796153mr",
-              "name": "Solar Max - Time of Use (United Energy)",
+              "id": "tru796029mr",
+              "name": "Solar Max - Time of Use (Powercor)",
               "type": "timeOfUse",
               "windows": [
                 {
@@ -13524,21 +13590,21 @@
                   "start": "16:00",
                   "end": "21:00",
                   "days": "all",
-                  "ratePerKWh": 0.4032
+                  "ratePerKWh": 0.4167
                 },
                 {
                   "label": "Shoulder",
                   "start": "00:00",
                   "end": "11:00",
                   "days": "all",
-                  "ratePerKWh": 0.2214
+                  "ratePerKWh": 0.2249
                 },
                 {
                   "label": "Shoulder",
                   "start": "21:00",
                   "end": "00:00",
                   "days": "all",
-                  "ratePerKWh": 0.2214
+                  "ratePerKWh": 0.2249
                 },
                 {
                   "label": "Off-peak",
@@ -13553,122 +13619,10 @@
               "feedInTariffPerKWh": 0.08
             },
             {
-              "id": "tru796629mr",
-              "name": "Home 365 - Peak Only (United Energy)",
+              "id": "tru796597mr",
+              "name": "Home 365 - Peak Only (Powercor)",
               "type": "flat",
-              "flatRatePerKWh": 0.2461,
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed; rates include the plan's guaranteed 10% discount",
-              "feedInTariffPerKWh": 0.015
-            },
-            {
-              "id": "tru796357mr",
-              "name": "Solar Max - Peak Only (AusNet)",
-              "type": "flat",
-              "flatRatePerKWh": 0.3198,
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed",
-              "feedInTariffPerKWh": 0.08
-            },
-            {
-              "id": "tru795967mr",
-              "name": "Solar Max - Time of Use (AusNet)",
-              "type": "timeOfUse",
-              "windows": [
-                {
-                  "label": "Peak",
-                  "start": "16:00",
-                  "end": "21:00",
-                  "days": "all",
-                  "ratePerKWh": 0.4764
-                },
-                {
-                  "label": "Shoulder",
-                  "start": "00:00",
-                  "end": "11:00",
-                  "days": "all",
-                  "ratePerKWh": 0.226
-                },
-                {
-                  "label": "Shoulder",
-                  "start": "21:00",
-                  "end": "00:00",
-                  "days": "all",
-                  "ratePerKWh": 0.226
-                },
-                {
-                  "label": "Off-peak",
-                  "start": "11:00",
-                  "end": "16:00",
-                  "days": "all",
-                  "ratePerKWh": 0.1759
-                }
-              ],
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed",
-              "feedInTariffPerKWh": 0.08
-            },
-            {
-              "id": "tru796581mr",
-              "name": "Home 365 - Peak Only (AusNet)",
-              "type": "flat",
-              "flatRatePerKWh": 0.2878,
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed; rates include the plan's guaranteed 10% discount",
-              "feedInTariffPerKWh": 0.015
-            },
-            {
-              "id": "tru796462mr",
-              "name": "Solar Max - Peak Only (Jemena)",
-              "type": "flat",
-              "flatRatePerKWh": 0.2747,
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed",
-              "feedInTariffPerKWh": 0.08
-            },
-            {
-              "id": "tru796091mr",
-              "name": "Solar Max - Time of Use (Jemena)",
-              "type": "timeOfUse",
-              "windows": [
-                {
-                  "label": "Peak",
-                  "start": "16:00",
-                  "end": "21:00",
-                  "days": "all",
-                  "ratePerKWh": 0.3757
-                },
-                {
-                  "label": "Shoulder",
-                  "start": "00:00",
-                  "end": "11:00",
-                  "days": "all",
-                  "ratePerKWh": 0.2176
-                },
-                {
-                  "label": "Shoulder",
-                  "start": "21:00",
-                  "end": "00:00",
-                  "days": "all",
-                  "ratePerKWh": 0.2176
-                },
-                {
-                  "label": "Off-peak",
-                  "start": "11:00",
-                  "end": "16:00",
-                  "days": "all",
-                  "ratePerKWh": 0.1765
-                }
-              ],
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed",
-              "feedInTariffPerKWh": 0.08
-            },
-            {
-              "id": "tru796613mr",
-              "name": "Home 365 - Peak Only (Jemena)",
-              "type": "flat",
-              "flatRatePerKWh": 0.2472,
+              "flatRatePerKWh": 0.254,
               "indicative": false,
               "source": "AER Energy Made Easy CDR feed; rates include the plan's guaranteed 10% discount",
               "feedInTariffPerKWh": 0.015
@@ -13730,17 +13684,17 @@
               "feedInTariffPerKWh": 0.015
             },
             {
-              "id": "tru796410mr",
-              "name": "Solar Max - Peak Only (Powercor)",
+              "id": "tru796462mr",
+              "name": "Solar Max - Peak Only (Jemena)",
               "type": "flat",
-              "flatRatePerKWh": 0.2822,
+              "flatRatePerKWh": 0.2747,
               "indicative": false,
               "source": "AER Energy Made Easy CDR feed",
               "feedInTariffPerKWh": 0.08
             },
             {
-              "id": "tru796029mr",
-              "name": "Solar Max - Time of Use (Powercor)",
+              "id": "tru796091mr",
+              "name": "Solar Max - Time of Use (Jemena)",
               "type": "timeOfUse",
               "windows": [
                 {
@@ -13748,21 +13702,133 @@
                   "start": "16:00",
                   "end": "21:00",
                   "days": "all",
-                  "ratePerKWh": 0.4167
+                  "ratePerKWh": 0.3757
                 },
                 {
                   "label": "Shoulder",
                   "start": "00:00",
                   "end": "11:00",
                   "days": "all",
-                  "ratePerKWh": 0.2249
+                  "ratePerKWh": 0.2176
                 },
                 {
                   "label": "Shoulder",
                   "start": "21:00",
                   "end": "00:00",
                   "days": "all",
-                  "ratePerKWh": 0.2249
+                  "ratePerKWh": 0.2176
+                },
+                {
+                  "label": "Off-peak",
+                  "start": "11:00",
+                  "end": "16:00",
+                  "days": "all",
+                  "ratePerKWh": 0.1765
+                }
+              ],
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed",
+              "feedInTariffPerKWh": 0.08
+            },
+            {
+              "id": "tru796613mr",
+              "name": "Home 365 - Peak Only (Jemena)",
+              "type": "flat",
+              "flatRatePerKWh": 0.2472,
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed; rates include the plan's guaranteed 10% discount",
+              "feedInTariffPerKWh": 0.015
+            },
+            {
+              "id": "tru796357mr",
+              "name": "Solar Max - Peak Only (AusNet)",
+              "type": "flat",
+              "flatRatePerKWh": 0.3198,
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed",
+              "feedInTariffPerKWh": 0.08
+            },
+            {
+              "id": "tru795967mr",
+              "name": "Solar Max - Time of Use (AusNet)",
+              "type": "timeOfUse",
+              "windows": [
+                {
+                  "label": "Peak",
+                  "start": "16:00",
+                  "end": "21:00",
+                  "days": "all",
+                  "ratePerKWh": 0.4764
+                },
+                {
+                  "label": "Shoulder",
+                  "start": "00:00",
+                  "end": "11:00",
+                  "days": "all",
+                  "ratePerKWh": 0.226
+                },
+                {
+                  "label": "Shoulder",
+                  "start": "21:00",
+                  "end": "00:00",
+                  "days": "all",
+                  "ratePerKWh": 0.226
+                },
+                {
+                  "label": "Off-peak",
+                  "start": "11:00",
+                  "end": "16:00",
+                  "days": "all",
+                  "ratePerKWh": 0.1759
+                }
+              ],
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed",
+              "feedInTariffPerKWh": 0.08
+            },
+            {
+              "id": "tru796581mr",
+              "name": "Home 365 - Peak Only (AusNet)",
+              "type": "flat",
+              "flatRatePerKWh": 0.2878,
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed; rates include the plan's guaranteed 10% discount",
+              "feedInTariffPerKWh": 0.015
+            },
+            {
+              "id": "tru796514mr",
+              "name": "Solar Max - Peak Only (United Energy)",
+              "type": "flat",
+              "flatRatePerKWh": 0.2735,
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed",
+              "feedInTariffPerKWh": 0.08
+            },
+            {
+              "id": "tru796153mr",
+              "name": "Solar Max - Time of Use (United Energy)",
+              "type": "timeOfUse",
+              "windows": [
+                {
+                  "label": "Peak",
+                  "start": "16:00",
+                  "end": "21:00",
+                  "days": "all",
+                  "ratePerKWh": 0.4032
+                },
+                {
+                  "label": "Shoulder",
+                  "start": "00:00",
+                  "end": "11:00",
+                  "days": "all",
+                  "ratePerKWh": 0.2214
+                },
+                {
+                  "label": "Shoulder",
+                  "start": "21:00",
+                  "end": "00:00",
+                  "days": "all",
+                  "ratePerKWh": 0.2214
                 },
                 {
                   "label": "Off-peak",
@@ -13777,10 +13843,10 @@
               "feedInTariffPerKWh": 0.08
             },
             {
-              "id": "tru796597mr",
-              "name": "Home 365 - Peak Only (Powercor)",
+              "id": "tru796629mr",
+              "name": "Home 365 - Peak Only (United Energy)",
               "type": "flat",
-              "flatRatePerKWh": 0.254,
+              "flatRatePerKWh": 0.2461,
               "indicative": false,
               "source": "AER Energy Made Easy CDR feed; rates include the plan's guaranteed 10% discount",
               "feedInTariffPerKWh": 0.015
@@ -14221,8 +14287,8 @@
           "name": "Flipped Energy",
           "plans": [
             {
-              "id": "fli814563mr",
-              "name": "Freedom Switched On 2.1! (United Energy)",
+              "id": "fli814542mr",
+              "name": "Freedom Switched On 2.1! (AusNet)",
               "type": "timeOfUse",
               "windows": [
                 {
@@ -14230,28 +14296,28 @@
                   "start": "17:00",
                   "end": "21:00",
                   "days": "all",
-                  "ratePerKWh": 0.5089
-                },
-                {
-                  "label": "Overnight",
-                  "start": "21:00",
-                  "end": "00:00",
-                  "days": "all",
-                  "ratePerKWh": 0.1648
-                },
-                {
-                  "label": "Overnight",
-                  "start": "00:00",
-                  "end": "09:00",
-                  "days": "all",
-                  "ratePerKWh": 0.1648
+                  "ratePerKWh": 0.5903
                 },
                 {
                   "label": "Day",
                   "start": "09:00",
                   "end": "17:00",
                   "days": "all",
-                  "ratePerKWh": 0.1444
+                  "ratePerKWh": 0.1824
+                },
+                {
+                  "label": "Overnight",
+                  "start": "21:00",
+                  "end": "00:00",
+                  "days": "all",
+                  "ratePerKWh": 0.1789
+                },
+                {
+                  "label": "Overnight",
+                  "start": "00:00",
+                  "end": "09:00",
+                  "days": "all",
+                  "ratePerKWh": 0.1789
                 }
               ],
               "indicative": false,
@@ -14259,8 +14325,8 @@
               "feedInTariffPerKWh": 0.0
             },
             {
-              "id": "fli814699mr",
-              "name": "Freedom Switched On 2.1! Midday Power (United Energy)",
+              "id": "fli814696mr",
+              "name": "Freedom Switched On 2.1! Midday Power (AusNet)",
               "type": "timeOfUse",
               "windows": [
                 {
@@ -14268,35 +14334,35 @@
                   "start": "17:00",
                   "end": "21:00",
                   "days": "all",
-                  "ratePerKWh": 0.5184
+                  "ratePerKWh": 0.6002
                 },
                 {
                   "label": "Day / Solar Soak",
                   "start": "09:00",
                   "end": "11:00",
                   "days": "all",
-                  "ratePerKWh": 0.1936
+                  "ratePerKWh": 0.2424
                 },
                 {
                   "label": "Day / Solar Soak",
                   "start": "14:00",
                   "end": "17:00",
                   "days": "all",
-                  "ratePerKWh": 0.1936
+                  "ratePerKWh": 0.2424
                 },
                 {
                   "label": "Overnight",
                   "start": "21:00",
                   "end": "00:00",
                   "days": "all",
-                  "ratePerKWh": 0.1742
+                  "ratePerKWh": 0.1888
                 },
                 {
                   "label": "Overnight",
                   "start": "00:00",
                   "end": "09:00",
                   "days": "all",
-                  "ratePerKWh": 0.1742
+                  "ratePerKWh": 0.1888
                 },
                 {
                   "label": "Solar Soak",
@@ -14311,10 +14377,10 @@
               "feedInTariffPerKWh": 0.0
             },
             {
-              "id": "fli804595mr",
-              "name": "Anytime Switched On! (United Energy)",
+              "id": "fli804600mr",
+              "name": "Anytime Switched On! (AusNet)",
               "type": "flat",
-              "flatRatePerKWh": 0.2417,
+              "flatRatePerKWh": 0.2793,
               "indicative": false,
               "source": "AER Energy Made Easy CDR feed",
               "feedInTariffPerKWh": 0.02
@@ -14419,8 +14485,8 @@
               "feedInTariffPerKWh": 0.02
             },
             {
-              "id": "fli814543mr",
-              "name": "Freedom Switched On 2.1! (Jemena)",
+              "id": "fli814563mr",
+              "name": "Freedom Switched On 2.1! (United Energy)",
               "type": "timeOfUse",
               "windows": [
                 {
@@ -14428,28 +14494,28 @@
                   "start": "17:00",
                   "end": "21:00",
                   "days": "all",
-                  "ratePerKWh": 0.5004
+                  "ratePerKWh": 0.5089
                 },
                 {
                   "label": "Overnight",
                   "start": "21:00",
                   "end": "00:00",
                   "days": "all",
-                  "ratePerKWh": 0.176
+                  "ratePerKWh": 0.1648
                 },
                 {
                   "label": "Overnight",
                   "start": "00:00",
                   "end": "09:00",
                   "days": "all",
-                  "ratePerKWh": 0.176
+                  "ratePerKWh": 0.1648
                 },
                 {
                   "label": "Day",
                   "start": "09:00",
                   "end": "17:00",
                   "days": "all",
-                  "ratePerKWh": 0.1493
+                  "ratePerKWh": 0.1444
                 }
               ],
               "indicative": false,
@@ -14457,8 +14523,8 @@
               "feedInTariffPerKWh": 0.0
             },
             {
-              "id": "fli814690mr",
-              "name": "Freedom Switched On 2.1! Midday Power (Jemena)",
+              "id": "fli814699mr",
+              "name": "Freedom Switched On 2.1! Midday Power (United Energy)",
               "type": "timeOfUse",
               "windows": [
                 {
@@ -14466,35 +14532,35 @@
                   "start": "17:00",
                   "end": "21:00",
                   "days": "all",
-                  "ratePerKWh": 0.5109
+                  "ratePerKWh": 0.5184
                 },
                 {
                   "label": "Day / Solar Soak",
                   "start": "09:00",
                   "end": "11:00",
                   "days": "all",
-                  "ratePerKWh": 0.1967
+                  "ratePerKWh": 0.1936
                 },
                 {
                   "label": "Day / Solar Soak",
                   "start": "14:00",
                   "end": "17:00",
                   "days": "all",
-                  "ratePerKWh": 0.1967
+                  "ratePerKWh": 0.1936
                 },
                 {
                   "label": "Overnight",
                   "start": "21:00",
                   "end": "00:00",
                   "days": "all",
-                  "ratePerKWh": 0.1865
+                  "ratePerKWh": 0.1742
                 },
                 {
                   "label": "Overnight",
                   "start": "00:00",
                   "end": "09:00",
                   "days": "all",
-                  "ratePerKWh": 0.1865
+                  "ratePerKWh": 0.1742
                 },
                 {
                   "label": "Solar Soak",
@@ -14509,10 +14575,10 @@
               "feedInTariffPerKWh": 0.0
             },
             {
-              "id": "fli804599mr",
-              "name": "Anytime Switched On! (Jemena)",
+              "id": "fli804595mr",
+              "name": "Anytime Switched On! (United Energy)",
               "type": "flat",
-              "flatRatePerKWh": 0.2474,
+              "flatRatePerKWh": 0.2417,
               "indicative": false,
               "source": "AER Energy Made Easy CDR feed",
               "feedInTariffPerKWh": 0.02
@@ -14617,8 +14683,8 @@
               "feedInTariffPerKWh": 0.02
             },
             {
-              "id": "fli814542mr",
-              "name": "Freedom Switched On 2.1! (AusNet)",
+              "id": "fli814543mr",
+              "name": "Freedom Switched On 2.1! (Jemena)",
               "type": "timeOfUse",
               "windows": [
                 {
@@ -14626,28 +14692,28 @@
                   "start": "17:00",
                   "end": "21:00",
                   "days": "all",
-                  "ratePerKWh": 0.5903
-                },
-                {
-                  "label": "Day",
-                  "start": "09:00",
-                  "end": "17:00",
-                  "days": "all",
-                  "ratePerKWh": 0.1824
+                  "ratePerKWh": 0.5004
                 },
                 {
                   "label": "Overnight",
                   "start": "21:00",
                   "end": "00:00",
                   "days": "all",
-                  "ratePerKWh": 0.1789
+                  "ratePerKWh": 0.176
                 },
                 {
                   "label": "Overnight",
                   "start": "00:00",
                   "end": "09:00",
                   "days": "all",
-                  "ratePerKWh": 0.1789
+                  "ratePerKWh": 0.176
+                },
+                {
+                  "label": "Day",
+                  "start": "09:00",
+                  "end": "17:00",
+                  "days": "all",
+                  "ratePerKWh": 0.1493
                 }
               ],
               "indicative": false,
@@ -14655,8 +14721,8 @@
               "feedInTariffPerKWh": 0.0
             },
             {
-              "id": "fli814696mr",
-              "name": "Freedom Switched On 2.1! Midday Power (AusNet)",
+              "id": "fli814690mr",
+              "name": "Freedom Switched On 2.1! Midday Power (Jemena)",
               "type": "timeOfUse",
               "windows": [
                 {
@@ -14664,35 +14730,35 @@
                   "start": "17:00",
                   "end": "21:00",
                   "days": "all",
-                  "ratePerKWh": 0.6002
+                  "ratePerKWh": 0.5109
                 },
                 {
                   "label": "Day / Solar Soak",
                   "start": "09:00",
                   "end": "11:00",
                   "days": "all",
-                  "ratePerKWh": 0.2424
+                  "ratePerKWh": 0.1967
                 },
                 {
                   "label": "Day / Solar Soak",
                   "start": "14:00",
                   "end": "17:00",
                   "days": "all",
-                  "ratePerKWh": 0.2424
+                  "ratePerKWh": 0.1967
                 },
                 {
                   "label": "Overnight",
                   "start": "21:00",
                   "end": "00:00",
                   "days": "all",
-                  "ratePerKWh": 0.1888
+                  "ratePerKWh": 0.1865
                 },
                 {
                   "label": "Overnight",
                   "start": "00:00",
                   "end": "09:00",
                   "days": "all",
-                  "ratePerKWh": 0.1888
+                  "ratePerKWh": 0.1865
                 },
                 {
                   "label": "Solar Soak",
@@ -14707,10 +14773,10 @@
               "feedInTariffPerKWh": 0.0
             },
             {
-              "id": "fli804600mr",
-              "name": "Anytime Switched On! (AusNet)",
+              "id": "fli804599mr",
+              "name": "Anytime Switched On! (Jemena)",
               "type": "flat",
-              "flatRatePerKWh": 0.2793,
+              "flatRatePerKWh": 0.2474,
               "indicative": false,
               "source": "AER Energy Made Easy CDR feed",
               "feedInTariffPerKWh": 0.02
@@ -14764,53 +14830,6 @@
               "name": "Happy Hour Battery + Solar + EV: Variable Prices (estimate) (United Energy)",
               "type": "flat",
               "flatRatePerKWh": 0.3226,
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed"
-            },
-            {
-              "id": "flo806816mr",
-              "name": "4Free Battery + Solar + EV: Variable Prices (estimate) (Jemena)",
-              "type": "timeOfUse",
-              "windows": [
-                {
-                  "label": "4Free Window",
-                  "start": "11:00",
-                  "end": "15:00",
-                  "days": "all",
-                  "ratePerKWh": 0.0
-                },
-                {
-                  "label": "All Other Times",
-                  "start": "00:00",
-                  "end": "11:00",
-                  "days": "all",
-                  "ratePerKWh": 0.3344
-                },
-                {
-                  "label": "All Other Times",
-                  "start": "15:00",
-                  "end": "00:00",
-                  "days": "all",
-                  "ratePerKWh": 0.3344
-                }
-              ],
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed"
-            },
-            {
-              "id": "flo806086mr",
-              "name": "Flow Home Battery + Solar + EV: Variable Prices (estimate) (Jemena)",
-              "type": "flat",
-              "flatRatePerKWh": 0.2381,
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed",
-              "feedInTariffPerKWh": 0.02
-            },
-            {
-              "id": "flo806126mr",
-              "name": "Happy Hour Battery + Solar + EV: Variable Prices (estimate) (Jemena)",
-              "type": "flat",
-              "flatRatePerKWh": 0.3344,
               "indicative": false,
               "source": "AER Energy Made Easy CDR feed"
             },
@@ -14905,6 +14924,53 @@
               "name": "Happy Hour Battery + Solar + EV: Variable Prices (estimate) (Powercor)",
               "type": "flat",
               "flatRatePerKWh": 0.338,
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed"
+            },
+            {
+              "id": "flo806816mr",
+              "name": "4Free Battery + Solar + EV: Variable Prices (estimate) (Jemena)",
+              "type": "timeOfUse",
+              "windows": [
+                {
+                  "label": "4Free Window",
+                  "start": "11:00",
+                  "end": "15:00",
+                  "days": "all",
+                  "ratePerKWh": 0.0
+                },
+                {
+                  "label": "All Other Times",
+                  "start": "00:00",
+                  "end": "11:00",
+                  "days": "all",
+                  "ratePerKWh": 0.3344
+                },
+                {
+                  "label": "All Other Times",
+                  "start": "15:00",
+                  "end": "00:00",
+                  "days": "all",
+                  "ratePerKWh": 0.3344
+                }
+              ],
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed"
+            },
+            {
+              "id": "flo806086mr",
+              "name": "Flow Home Battery + Solar + EV: Variable Prices (estimate) (Jemena)",
+              "type": "flat",
+              "flatRatePerKWh": 0.2381,
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed",
+              "feedInTariffPerKWh": 0.02
+            },
+            {
+              "id": "flo806126mr",
+              "name": "Happy Hour Battery + Solar + EV: Variable Prices (estimate) (Jemena)",
+              "type": "flat",
+              "flatRatePerKWh": 0.3344,
               "indicative": false,
               "source": "AER Energy Made Easy CDR feed"
             },
@@ -15012,8 +15078,8 @@
               "source": "globirdenergy.com.au/energy-saver/easy-ev, checked 8 Aug 2026: 6c inc GST 11am-2pm and 12am-6am every day is published and VERIFIED. Other rates are postcode-document-gated - indicative estimates, correct against your bill. Third-party listings report the 6c rate applies to the first 20 kWh/day averaged over the billing period - check your plan document. Must own or regularly access an EV."
             },
             {
-              "id": "glo803769mr",
-              "name": "GloBird  EASYEV Residential (Flexible Rate With CL) United Energy",
+              "id": "glo803765mr",
+              "name": "GloBird  EASYEV Residential (Flexible Rate With CL) Jemena",
               "type": "timeOfUse",
               "windows": [
                 {
@@ -15021,7 +15087,7 @@
                   "start": "16:00",
                   "end": "23:00",
                   "days": "all",
-                  "ratePerKWh": 0.605
+                  "ratePerKWh": 0.594
                 },
                 {
                   "label": "Flexible",
@@ -15042,29 +15108,29 @@
                   "start": "06:00",
                   "end": "11:00",
                   "days": "all",
-                  "ratePerKWh": 0.341
+                  "ratePerKWh": 0.352
                 },
                 {
                   "label": "Flexible",
                   "start": "14:00",
                   "end": "16:00",
                   "days": "all",
-                  "ratePerKWh": 0.341
+                  "ratePerKWh": 0.352
                 },
                 {
                   "label": "Flexible",
                   "start": "23:00",
                   "end": "00:00",
                   "days": "all",
-                  "ratePerKWh": 0.341
+                  "ratePerKWh": 0.352
                 }
               ],
               "indicative": false,
               "source": "AER Energy Made Easy CDR feed"
             },
             {
-              "id": "glo803770mr",
-              "name": "GloBird  EASYEV Residential (Flexible Rate) United Energy",
+              "id": "glo803766mr",
+              "name": "GloBird  EASYEV Residential (Flexible Rate) Jemena",
               "type": "timeOfUse",
               "windows": [
                 {
@@ -15072,7 +15138,7 @@
                   "start": "16:00",
                   "end": "23:00",
                   "days": "all",
-                  "ratePerKWh": 0.605
+                  "ratePerKWh": 0.594
                 },
                 {
                   "label": "Flexible",
@@ -15093,29 +15159,29 @@
                   "start": "06:00",
                   "end": "11:00",
                   "days": "all",
-                  "ratePerKWh": 0.341
+                  "ratePerKWh": 0.352
                 },
                 {
                   "label": "Flexible",
                   "start": "14:00",
                   "end": "16:00",
                   "days": "all",
-                  "ratePerKWh": 0.341
+                  "ratePerKWh": 0.352
                 },
                 {
                   "label": "Flexible",
                   "start": "23:00",
                   "end": "00:00",
                   "days": "all",
-                  "ratePerKWh": 0.341
+                  "ratePerKWh": 0.352
                 }
               ],
               "indicative": false,
               "source": "AER Energy Made Easy CDR feed"
             },
             {
-              "id": "glo812641mr",
-              "name": "GloBird  Combo FOUR4FREE Residential (Flexible Rate With CL) United Energy",
+              "id": "glo812629mr",
+              "name": "GloBird  Combo FOUR4FREE Residential (Flexible Rate With CL) Jemena",
               "type": "timeOfUse",
               "windows": [
                 {
@@ -15123,7 +15189,7 @@
                   "start": "16:00",
                   "end": "23:00",
                   "days": "all",
-                  "ratePerKWh": 0.3795
+                  "ratePerKWh": 0.3575
                 },
                 {
                   "label": "Flexible",
@@ -15137,21 +15203,21 @@
                   "start": "15:00",
                   "end": "16:00",
                   "days": "all",
-                  "ratePerKWh": 0.2233
+                  "ratePerKWh": 0.22
                 },
                 {
                   "label": "Flexible",
                   "start": "23:00",
                   "end": "00:00",
                   "days": "all",
-                  "ratePerKWh": 0.2233
+                  "ratePerKWh": 0.22
                 },
                 {
                   "label": "Flexible",
                   "start": "00:00",
                   "end": "11:00",
                   "days": "all",
-                  "ratePerKWh": 0.2233
+                  "ratePerKWh": 0.22
                 }
               ],
               "indicative": false,
@@ -15304,8 +15370,8 @@
               "source": "AER Energy Made Easy CDR feed"
             },
             {
-              "id": "glo803765mr",
-              "name": "GloBird  EASYEV Residential (Flexible Rate With CL) Jemena",
+              "id": "glo803769mr",
+              "name": "GloBird  EASYEV Residential (Flexible Rate With CL) United Energy",
               "type": "timeOfUse",
               "windows": [
                 {
@@ -15313,7 +15379,7 @@
                   "start": "16:00",
                   "end": "23:00",
                   "days": "all",
-                  "ratePerKWh": 0.594
+                  "ratePerKWh": 0.605
                 },
                 {
                   "label": "Flexible",
@@ -15334,29 +15400,29 @@
                   "start": "06:00",
                   "end": "11:00",
                   "days": "all",
-                  "ratePerKWh": 0.352
+                  "ratePerKWh": 0.341
                 },
                 {
                   "label": "Flexible",
                   "start": "14:00",
                   "end": "16:00",
                   "days": "all",
-                  "ratePerKWh": 0.352
+                  "ratePerKWh": 0.341
                 },
                 {
                   "label": "Flexible",
                   "start": "23:00",
                   "end": "00:00",
                   "days": "all",
-                  "ratePerKWh": 0.352
+                  "ratePerKWh": 0.341
                 }
               ],
               "indicative": false,
               "source": "AER Energy Made Easy CDR feed"
             },
             {
-              "id": "glo803766mr",
-              "name": "GloBird  EASYEV Residential (Flexible Rate) Jemena",
+              "id": "glo803770mr",
+              "name": "GloBird  EASYEV Residential (Flexible Rate) United Energy",
               "type": "timeOfUse",
               "windows": [
                 {
@@ -15364,7 +15430,7 @@
                   "start": "16:00",
                   "end": "23:00",
                   "days": "all",
-                  "ratePerKWh": 0.594
+                  "ratePerKWh": 0.605
                 },
                 {
                   "label": "Flexible",
@@ -15385,29 +15451,29 @@
                   "start": "06:00",
                   "end": "11:00",
                   "days": "all",
-                  "ratePerKWh": 0.352
+                  "ratePerKWh": 0.341
                 },
                 {
                   "label": "Flexible",
                   "start": "14:00",
                   "end": "16:00",
                   "days": "all",
-                  "ratePerKWh": 0.352
+                  "ratePerKWh": 0.341
                 },
                 {
                   "label": "Flexible",
                   "start": "23:00",
                   "end": "00:00",
                   "days": "all",
-                  "ratePerKWh": 0.352
+                  "ratePerKWh": 0.341
                 }
               ],
               "indicative": false,
               "source": "AER Energy Made Easy CDR feed"
             },
             {
-              "id": "glo812629mr",
-              "name": "GloBird  Combo FOUR4FREE Residential (Flexible Rate With CL) Jemena",
+              "id": "glo812641mr",
+              "name": "GloBird  Combo FOUR4FREE Residential (Flexible Rate With CL) United Energy",
               "type": "timeOfUse",
               "windows": [
                 {
@@ -15415,7 +15481,7 @@
                   "start": "16:00",
                   "end": "23:00",
                   "days": "all",
-                  "ratePerKWh": 0.3575
+                  "ratePerKWh": 0.3795
                 },
                 {
                   "label": "Flexible",
@@ -15429,21 +15495,21 @@
                   "start": "15:00",
                   "end": "16:00",
                   "days": "all",
-                  "ratePerKWh": 0.22
+                  "ratePerKWh": 0.2233
                 },
                 {
                   "label": "Flexible",
                   "start": "23:00",
                   "end": "00:00",
                   "days": "all",
-                  "ratePerKWh": 0.22
+                  "ratePerKWh": 0.2233
                 },
                 {
                   "label": "Flexible",
                   "start": "00:00",
                   "end": "11:00",
                   "days": "all",
-                  "ratePerKWh": 0.22
+                  "ratePerKWh": 0.2233
                 }
               ],
               "indicative": false,
@@ -16127,33 +16193,6 @@
           "name": "Momentum Energy",
           "plans": [
             {
-              "id": "mom799381mr",
-              "name": "Bill Boss Electricity (Powercor)",
-              "type": "flat",
-              "flatRatePerKWh": 0.2827,
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed",
-              "feedInTariffPerKWh": 0.009
-            },
-            {
-              "id": "mom799436mr",
-              "name": "Home Comfort Electricity (Powercor)",
-              "type": "flat",
-              "flatRatePerKWh": 0.2475,
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed",
-              "feedInTariffPerKWh": 0.009
-            },
-            {
-              "id": "mom788116mr",
-              "name": "NAB Goodies (Powercor)",
-              "type": "flat",
-              "flatRatePerKWh": 0.2475,
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed",
-              "feedInTariffPerKWh": 0.009
-            },
-            {
               "id": "mom799377mr",
               "name": "Bill Boss Electricity (Jemena)",
               "type": "flat",
@@ -16176,6 +16215,33 @@
               "name": "NAB Goodies (Jemena)",
               "type": "flat",
               "flatRatePerKWh": 0.242,
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed",
+              "feedInTariffPerKWh": 0.009
+            },
+            {
+              "id": "mom799381mr",
+              "name": "Bill Boss Electricity (Powercor)",
+              "type": "flat",
+              "flatRatePerKWh": 0.2827,
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed",
+              "feedInTariffPerKWh": 0.009
+            },
+            {
+              "id": "mom799436mr",
+              "name": "Home Comfort Electricity (Powercor)",
+              "type": "flat",
+              "flatRatePerKWh": 0.2475,
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed",
+              "feedInTariffPerKWh": 0.009
+            },
+            {
+              "id": "mom788116mr",
+              "name": "NAB Goodies (Powercor)",
+              "type": "flat",
+              "flatRatePerKWh": 0.2475,
               "indicative": false,
               "source": "AER Energy Made Easy CDR feed",
               "feedInTariffPerKWh": 0.009
@@ -16208,33 +16274,6 @@
               "feedInTariffPerKWh": 0.009
             },
             {
-              "id": "mom799373mr",
-              "name": "Bill Boss Electricity (CitiPower)",
-              "type": "flat",
-              "flatRatePerKWh": 0.2596,
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed",
-              "feedInTariffPerKWh": 0.009
-            },
-            {
-              "id": "mom799432mr",
-              "name": "Home Comfort Electricity (CitiPower)",
-              "type": "flat",
-              "flatRatePerKWh": 0.2299,
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed",
-              "feedInTariffPerKWh": 0.009
-            },
-            {
-              "id": "mom788112mr",
-              "name": "NAB Goodies (CitiPower)",
-              "type": "flat",
-              "flatRatePerKWh": 0.2299,
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed",
-              "feedInTariffPerKWh": 0.009
-            },
-            {
               "id": "mom799370mr",
               "name": "Bill Boss Electricity (AusNet)",
               "type": "flat",
@@ -16260,12 +16299,95 @@
               "indicative": false,
               "source": "AER Energy Made Easy CDR feed",
               "feedInTariffPerKWh": 0.009
+            },
+            {
+              "id": "mom799373mr",
+              "name": "Bill Boss Electricity (CitiPower)",
+              "type": "flat",
+              "flatRatePerKWh": 0.2596,
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed",
+              "feedInTariffPerKWh": 0.009
+            },
+            {
+              "id": "mom799432mr",
+              "name": "Home Comfort Electricity (CitiPower)",
+              "type": "flat",
+              "flatRatePerKWh": 0.2299,
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed",
+              "feedInTariffPerKWh": 0.009
+            },
+            {
+              "id": "mom788112mr",
+              "name": "NAB Goodies (CitiPower)",
+              "type": "flat",
+              "flatRatePerKWh": 0.2299,
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed",
+              "feedInTariffPerKWh": 0.009
             }
           ]
         },
         {
           "name": "Nectr",
           "plans": [
+            {
+              "id": "nec802179mr",
+              "name": "Nectr GreenPower - United Energy - October 2026",
+              "type": "flat",
+              "flatRatePerKWh": 0.2735,
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed",
+              "feedInTariffPerKWh": 0.01
+            },
+            {
+              "id": "nec802189mr",
+              "name": "Nectr GreenPower TOU - United Energy - October 2026",
+              "type": "timeOfUse",
+              "windows": [
+                {
+                  "label": "Peak",
+                  "start": "16:00",
+                  "end": "21:00",
+                  "days": "all",
+                  "ratePerKWh": 0.4032
+                },
+                {
+                  "label": "Shoulder",
+                  "start": "21:00",
+                  "end": "00:00",
+                  "days": "all",
+                  "ratePerKWh": 0.2214
+                },
+                {
+                  "label": "Shoulder",
+                  "start": "00:00",
+                  "end": "11:00",
+                  "days": "all",
+                  "ratePerKWh": 0.2214
+                },
+                {
+                  "label": "Off-peak",
+                  "start": "11:00",
+                  "end": "16:00",
+                  "days": "all",
+                  "ratePerKWh": 0.1726
+                }
+              ],
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed",
+              "feedInTariffPerKWh": 0.01
+            },
+            {
+              "id": "nec802180mr",
+              "name": "Nectr GreenPower + CL - United Energy - October 2026",
+              "type": "flat",
+              "flatRatePerKWh": 0.2735,
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed",
+              "feedInTariffPerKWh": 0.01
+            },
             {
               "id": "nec802177mr",
               "name": "Nectr GreenPower - Powercor - October 2026",
@@ -16323,17 +16445,17 @@
               "feedInTariffPerKWh": 0.01
             },
             {
-              "id": "nec802179mr",
-              "name": "Nectr GreenPower - United Energy - October 2026",
+              "id": "nec802171mr",
+              "name": "Nectr GreenPower - AusNet - October 2026",
               "type": "flat",
-              "flatRatePerKWh": 0.2735,
+              "flatRatePerKWh": 0.3198,
               "indicative": false,
               "source": "AER Energy Made Easy CDR feed",
               "feedInTariffPerKWh": 0.01
             },
             {
-              "id": "nec802189mr",
-              "name": "Nectr GreenPower TOU - United Energy - October 2026",
+              "id": "nec802181mr",
+              "name": "Nectr GreenPower TOU - AusNet - October 2026",
               "type": "timeOfUse",
               "windows": [
                 {
@@ -16341,28 +16463,28 @@
                   "start": "16:00",
                   "end": "21:00",
                   "days": "all",
-                  "ratePerKWh": 0.4032
+                  "ratePerKWh": 0.4764
                 },
                 {
                   "label": "Shoulder",
                   "start": "21:00",
                   "end": "00:00",
                   "days": "all",
-                  "ratePerKWh": 0.2214
+                  "ratePerKWh": 0.226
                 },
                 {
                   "label": "Shoulder",
                   "start": "00:00",
                   "end": "11:00",
                   "days": "all",
-                  "ratePerKWh": 0.2214
+                  "ratePerKWh": 0.226
                 },
                 {
                   "label": "Off-peak",
                   "start": "11:00",
                   "end": "16:00",
                   "days": "all",
-                  "ratePerKWh": 0.1726
+                  "ratePerKWh": 0.1759
                 }
               ],
               "indicative": false,
@@ -16370,10 +16492,10 @@
               "feedInTariffPerKWh": 0.01
             },
             {
-              "id": "nec802180mr",
-              "name": "Nectr GreenPower + CL - United Energy - October 2026",
+              "id": "nec802172mr",
+              "name": "Nectr GreenPower + CL - AusNet - October 2026",
               "type": "flat",
-              "flatRatePerKWh": 0.2735,
+              "flatRatePerKWh": 0.3198,
               "indicative": false,
               "source": "AER Energy Made Easy CDR feed",
               "feedInTariffPerKWh": 0.01
@@ -16486,62 +16608,6 @@
               "name": "Nectr GreenPower + CL - Jemena - October 2026",
               "type": "flat",
               "flatRatePerKWh": 0.2741,
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed",
-              "feedInTariffPerKWh": 0.01
-            },
-            {
-              "id": "nec802171mr",
-              "name": "Nectr GreenPower - AusNet - October 2026",
-              "type": "flat",
-              "flatRatePerKWh": 0.3198,
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed",
-              "feedInTariffPerKWh": 0.01
-            },
-            {
-              "id": "nec802181mr",
-              "name": "Nectr GreenPower TOU - AusNet - October 2026",
-              "type": "timeOfUse",
-              "windows": [
-                {
-                  "label": "Peak",
-                  "start": "16:00",
-                  "end": "21:00",
-                  "days": "all",
-                  "ratePerKWh": 0.4764
-                },
-                {
-                  "label": "Shoulder",
-                  "start": "21:00",
-                  "end": "00:00",
-                  "days": "all",
-                  "ratePerKWh": 0.226
-                },
-                {
-                  "label": "Shoulder",
-                  "start": "00:00",
-                  "end": "11:00",
-                  "days": "all",
-                  "ratePerKWh": 0.226
-                },
-                {
-                  "label": "Off-peak",
-                  "start": "11:00",
-                  "end": "16:00",
-                  "days": "all",
-                  "ratePerKWh": 0.1759
-                }
-              ],
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed",
-              "feedInTariffPerKWh": 0.01
-            },
-            {
-              "id": "nec802172mr",
-              "name": "Nectr GreenPower + CL - AusNet - October 2026",
-              "type": "flat",
-              "flatRatePerKWh": 0.3198,
               "indicative": false,
               "source": "AER Energy Made Easy CDR feed",
               "feedInTariffPerKWh": 0.01
@@ -19498,7 +19564,7 @@
               "source": "alintaenergy.com.au HomeEV page, checked 8 Aug 2026: 8c/kWh 12am-6am is published and VERIFIED ('just 8c/kWh from 12am to 6am'). Day rates and the official state list are postcode-gated - the day figure here is an indicative estimate, correct against your bill. Proof of EV ownership and a smart meter required; reasonable use policy applies to the 8c window."
             },
             {
-              "id": "ali1115536mre7",
+              "id": "ali1115536mre8",
               "name": "SolarBalance Choice - Demand Single Rate",
               "type": "flat",
               "flatRatePerKWh": 0.4924,
@@ -19507,7 +19573,7 @@
               "feedInTariffPerKWh": 0.05
             },
             {
-              "id": "ali1115538mre7",
+              "id": "ali1115538mre8",
               "name": "SolarBalance Choice - Single Rate",
               "type": "flat",
               "flatRatePerKWh": 0.4401,
@@ -19516,7 +19582,7 @@
               "feedInTariffPerKWh": 0.05
             },
             {
-              "id": "ali1115537mre7",
+              "id": "ali1115537mre8",
               "name": "SolarBalance Choice - Time of Use (Interval)",
               "type": "timeOfUse",
               "windows": [
@@ -20339,8 +20405,8 @@
           "name": "Flipped Energy",
           "plans": [
             {
-              "id": "fea1154607mre2",
-              "name": "Freedom Switched On 2.2!",
+              "id": "fea1221402mre1",
+              "name": "Freedom Switched On 2.3!",
               "type": "timeOfUse",
               "windows": [
                 {
@@ -20348,21 +20414,21 @@
                   "start": "09:00",
                   "end": "17:00",
                   "days": "all",
-                  "ratePerKWh": 0.14
+                  "ratePerKWh": 0.143
                 },
                 {
                   "label": "Evening",
                   "start": "17:00",
                   "end": "21:00",
                   "days": "all",
-                  "ratePerKWh": 0.6428
+                  "ratePerKWh": 0.583
                 },
                 {
                   "label": "Overnight",
                   "start": "21:00",
                   "end": "09:00",
                   "days": "all",
-                  "ratePerKWh": 0.4336
+                  "ratePerKWh": 0.407
                 }
               ],
               "indicative": false,
@@ -20463,7 +20529,7 @@
               "feedInTariffPerKWh": 0.02
             },
             {
-              "id": "fp11199061mre1",
+              "id": "fp11199061mre2",
               "name": "Happy Hour Battery+Solar+EV: Variable Prices (estimate)",
               "type": "flat",
               "flatRatePerKWh": 0.3743,
@@ -20506,7 +20572,7 @@
           "name": "GloBird Energy",
           "plans": [
             {
-              "id": "glo1202265mre1",
+              "id": "glo1221660mre1",
               "name": "EASYEV Residential (Flexible Rate)-SAPN",
               "type": "timeOfUse",
               "windows": [
@@ -20515,49 +20581,49 @@
                   "start": "16:00",
                   "end": "23:00",
                   "days": "all",
-                  "ratePerKWh": 0.616
+                  "ratePerKWh": 0.693
                 },
                 {
                   "label": "Off Peak Usage",
                   "start": "11:00",
-                  "end": "14:00",
+                  "end": "15:00",
                   "days": "all",
-                  "ratePerKWh": 0.06
+                  "ratePerKWh": 0.08
                 },
                 {
                   "label": "Off Peak Usage",
-                  "start": "00:00",
-                  "end": "06:00",
+                  "start": "01:00",
+                  "end": "05:00",
                   "days": "all",
-                  "ratePerKWh": 0.06
+                  "ratePerKWh": 0.08
                 },
                 {
                   "label": "Shoulder Usage",
-                  "start": "06:00",
-                  "end": "11:00",
-                  "days": "all",
-                  "ratePerKWh": 0.308
-                },
-                {
-                  "label": "Shoulder Usage",
-                  "start": "14:00",
+                  "start": "15:00",
                   "end": "16:00",
                   "days": "all",
-                  "ratePerKWh": 0.308
+                  "ratePerKWh": 0.418
                 },
                 {
                   "label": "Shoulder Usage",
                   "start": "23:00",
-                  "end": "24:00",
+                  "end": "01:00",
                   "days": "all",
-                  "ratePerKWh": 0.308
+                  "ratePerKWh": 0.418
+                },
+                {
+                  "label": "Shoulder Usage",
+                  "start": "05:00",
+                  "end": "11:00",
+                  "days": "all",
+                  "ratePerKWh": 0.418
                 }
               ],
               "indicative": false,
               "source": "AER Energy Made Easy CDR feed"
             },
             {
-              "id": "glo1215758mre1",
+              "id": "glo1221670mre1",
               "name": "FOUR4FREE Residential (Flexible Rate)-SAPN",
               "type": "timeOfUse",
               "windows": [
@@ -20566,7 +20632,7 @@
                   "start": "16:00",
                   "end": "23:00",
                   "days": "all",
-                  "ratePerKWh": 0.5995
+                  "ratePerKWh": 0.638
                 },
                 {
                   "label": "Off Peak Usage",
@@ -20580,21 +20646,21 @@
                   "start": "15:00",
                   "end": "16:00",
                   "days": "all",
-                  "ratePerKWh": 0.3036
+                  "ratePerKWh": 0.363
                 },
                 {
                   "label": "Shoulder Usage",
                   "start": "23:00",
                   "end": "24:00",
                   "days": "all",
-                  "ratePerKWh": 0.3036
+                  "ratePerKWh": 0.363
                 },
                 {
                   "label": "Shoulder Usage",
                   "start": "00:00",
                   "end": "11:00",
                   "days": "all",
-                  "ratePerKWh": 0.3036
+                  "ratePerKWh": 0.363
                 }
               ],
               "indicative": false,
@@ -20653,7 +20719,7 @@
               "feedInTariffPerKWh": 0.0
             },
             {
-              "id": "glo1202236mre1",
+              "id": "glo1221585mre1",
               "name": "FULLHOUSE Residential (Flexible Rate)-SAPN",
               "type": "timeOfUse",
               "windows": [
@@ -20662,80 +20728,35 @@
                   "start": "15:00",
                   "end": "24:00",
                   "days": "all",
-                  "ratePerKWh": 0.4268
+                  "ratePerKWh": 0.4906
                 },
                 {
                   "label": "Peak Usage",
                   "start": "00:00",
                   "end": "01:00",
                   "days": "all",
-                  "ratePerKWh": 0.4268
+                  "ratePerKWh": 0.4906
                 },
                 {
                   "label": "Peak Usage",
                   "start": "06:00",
                   "end": "10:00",
                   "days": "all",
-                  "ratePerKWh": 0.4268
+                  "ratePerKWh": 0.4906
                 },
                 {
                   "label": "Off Peak Usage",
                   "start": "01:00",
                   "end": "06:00",
                   "days": "all",
-                  "ratePerKWh": 0.2585
+                  "ratePerKWh": 0.308
                 },
                 {
                   "label": "Shoulder Usage",
                   "start": "10:00",
                   "end": "15:00",
                   "days": "all",
-                  "ratePerKWh": 0.2585
-                }
-              ],
-              "indicative": false,
-              "source": "AER Energy Made Easy CDR feed",
-              "feedInTariffPerKWh": 0.01
-            },
-            {
-              "id": "glo1202246mre1",
-              "name": "ULTRAEASY Residential (Flexible Rate)-SAPN",
-              "type": "timeOfUse",
-              "windows": [
-                {
-                  "label": "Peak Usage",
-                  "start": "15:00",
-                  "end": "24:00",
-                  "days": "all",
-                  "ratePerKWh": 0.4565
-                },
-                {
-                  "label": "Peak Usage",
-                  "start": "00:00",
-                  "end": "01:00",
-                  "days": "all",
-                  "ratePerKWh": 0.4565
-                },
-                {
-                  "label": "Peak Usage",
-                  "start": "06:00",
-                  "end": "10:00",
-                  "days": "all",
-                  "ratePerKWh": 0.4565
-                },
-                {
-                  "label": "Off Peak Usage",
-                  "start": "01:00",
-                  "end": "06:00",
-                  "days": "all",
-                  "ratePerKWh": 0.2585
-                },
-                {
-                  "label": "Shoulder Usage",
-                  "start": "10:00",
-                  "end": "15:00",
-                  "days": "all",
-                  "ratePerKWh": 0.2585
+                  "ratePerKWh": 0.308
                 }
               ],
               "indicative": false,
@@ -21035,6 +21056,15 @@
         {
           "name": "Momentum Energy",
           "plans": [
+            {
+              "id": "mom1220825mre1",
+              "name": "Solar Surplus",
+              "type": "flat",
+              "flatRatePerKWh": 0.4191,
+              "indicative": false,
+              "source": "AER Energy Made Easy CDR feed",
+              "feedInTariffPerKWh": 0.1
+            },
             {
               "id": "mom1162916mre2",
               "name": "Bill Boss Electricity",
@@ -24502,6 +24532,20 @@
       "since": "2026-11-02"
     },
     {
+      "identity": "fea1154593mre",
+      "state": "NSW",
+      "provider": "Flipped Energy",
+      "name": "Freedom Switched On 2.2! (Endeavour)",
+      "since": "2026-11-29"
+    },
+    {
+      "identity": "fea1154606mre",
+      "state": "NSW",
+      "provider": "Flipped Energy",
+      "name": "Freedom Switched On 2.2! Controlled Load (Endeavour)",
+      "since": "2026-11-29"
+    },
+    {
       "identity": "glo1202247mre",
       "state": "NSW",
       "provider": "GloBird Energy",
@@ -24521,6 +24565,48 @@
       "provider": "GloBird Energy",
       "name": "FOUR4FREE Residential (Flexible Rate)-Essential",
       "since": "2026-11-02"
+    },
+    {
+      "identity": "glo1202257mre",
+      "state": "NSW",
+      "provider": "GloBird Energy",
+      "name": "EASYEV Residential (Flexible Rate)-Ausgrid",
+      "since": "2026-11-29"
+    },
+    {
+      "identity": "glo1202259mre",
+      "state": "NSW",
+      "provider": "GloBird Energy",
+      "name": "EASYEV Residential (Flexible Rate)-Endeavour",
+      "since": "2026-11-29"
+    },
+    {
+      "identity": "glo1202263mre",
+      "state": "NSW",
+      "provider": "GloBird Energy",
+      "name": "EASYEV Residential (Flexible Rate)-Essential",
+      "since": "2026-11-29"
+    },
+    {
+      "identity": "glo1215750mre",
+      "state": "NSW",
+      "provider": "GloBird Energy",
+      "name": "FOUR4FREE Residential (Flexible Rate)-Ausgrid",
+      "since": "2026-11-29"
+    },
+    {
+      "identity": "glo1215752mre",
+      "state": "NSW",
+      "provider": "GloBird Energy",
+      "name": "FOUR4FREE Residential (Flexible Rate)-Endeavour",
+      "since": "2026-11-29"
+    },
+    {
+      "identity": "glo1215756mre",
+      "state": "NSW",
+      "provider": "GloBird Energy",
+      "name": "FOUR4FREE Residential (Flexible Rate)-Essential",
+      "since": "2026-11-29"
     },
     {
       "identity": "agl1055588mre",
@@ -24572,11 +24658,32 @@
       "since": "2026-11-02"
     },
     {
+      "identity": "glo1202261mre",
+      "state": "QLD",
+      "provider": "GloBird Energy",
+      "name": "EASYEV Residential (Flexible Rate)-Energex",
+      "since": "2026-11-29"
+    },
+    {
       "identity": "glo1212444mre",
       "state": "QLD",
       "provider": "GloBird Energy",
       "name": "SOLARPLUS Residential (Flexible Energy)-Energex",
       "since": "2026-11-22"
+    },
+    {
+      "identity": "glo1215754mre",
+      "state": "QLD",
+      "provider": "GloBird Energy",
+      "name": "FOUR4FREE Residential (Flexible Rate)-Energex",
+      "since": "2026-11-29"
+    },
+    {
+      "identity": "glo1218566mre",
+      "state": "QLD",
+      "provider": "GloBird Energy",
+      "name": "SOLARPLUS Residential (Flexible Energy)-Energex",
+      "since": "2026-11-29"
     },
     {
       "identity": "sum1175998mre",
@@ -24649,11 +24756,46 @@
       "since": "2026-11-02"
     },
     {
+      "identity": "fea1154607mre",
+      "state": "SA",
+      "provider": "Flipped Energy",
+      "name": "Freedom Switched On 2.2!",
+      "since": "2026-11-29"
+    },
+    {
+      "identity": "glo1202236mre",
+      "state": "SA",
+      "provider": "GloBird Energy",
+      "name": "FULLHOUSE Residential (Flexible Rate)-SAPN",
+      "since": "2026-11-29"
+    },
+    {
+      "identity": "glo1202246mre",
+      "state": "SA",
+      "provider": "GloBird Energy",
+      "name": "ULTRAEASY Residential (Flexible Rate)-SAPN",
+      "since": "2026-11-29"
+    },
+    {
       "identity": "glo1202255mre",
       "state": "SA",
       "provider": "GloBird Energy",
       "name": "FOUR4FREE Residential (Flexible Rate)-SAPN",
       "since": "2026-11-02"
+    },
+    {
+      "identity": "glo1202265mre",
+      "state": "SA",
+      "provider": "GloBird Energy",
+      "name": "EASYEV Residential (Flexible Rate)-SAPN",
+      "since": "2026-11-29"
+    },
+    {
+      "identity": "glo1215758mre",
+      "state": "SA",
+      "provider": "GloBird Energy",
+      "name": "FOUR4FREE Residential (Flexible Rate)-SAPN",
+      "since": "2026-11-29"
     },
     {
       "identity": "ior1159318mre",
@@ -24697,7 +24839,6 @@
     "NSW|Dodo",
     "NSW|EnergyAustralia",
     "NSW|Ezi Power",
-    "NSW|Flipped Energy",
     "NSW|Flow Power",
     "NSW|GEE Energy",
     "NSW|Kogan Energy",
@@ -24733,7 +24874,6 @@
     "SA|Diamond Energy",
     "SA|EnergyAustralia",
     "SA|Ezi Power",
-    "SA|Flipped Energy",
     "SA|Flow Power",
     "SA|Kogan Energy",
     "SA|Lumo Energy",
