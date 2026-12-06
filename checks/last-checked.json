@@ -9,8 +9,8 @@
     "result": "https://github.com/danpatmore/hybridedge-vehicle-specs/pull/18 (report only, no data changes)"
   },
   "providers": {
-    "date": "2026-11-22",
-    "result": "no changes"
+    "date": "2026-12-05",
+    "result": "no changes; not readable: ORIX (HTTP 403); Savvy has no public source"
   },
   "ato": {
     "date": "2026-11-07",
