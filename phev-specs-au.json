@@ -1,6 +1,6 @@
 {
- "version": "1.34.2",
- "lastUpdated": "2026-11-22",
+ "version": "1.35.0",
+ "lastUpdated": "2026-12-09",
  "vehicles": [
   {
    "id": "A1B2C3D4-0003-0003-0003-000000000001",
@@ -6840,6 +6840,53 @@
    ],
    "lastVerifiedDate": "2026-11-10",
    "notes": "Added 10 Nov 2026 (vehicle sweep; held on 1 Oct for chemistry or warranty, which can now be blank). Needs build 242 or later: earlier builds leave a car with unpublished fields out of the list. Coupe $477,310, Spider $525,010 BOC. 7.4 kWh, called usable by Australian press; no gross figure, so both carry it. Chemistry not published. Battery warranty 6 years / 75,000 km in Australian reviews (search snippets; an aggregator says 5 years). AC rating from an aggregator only (7.4 kW), blank; no DC. 2,993 cc twin-turbo V6 plus motor, system 515 kW / 720 Nm from the MY25 update (CarExpert news, carsales; CarExpert's spec page still shows 500 kW). Tank (65 L McLaren snippet, 66 L, 72 L CarExpert), EV range (30 and 31 km, no cycle) and mass (coupe and Spider differ) are blank.",
+   "kerbMassKg": null
+  },
+  {
+   "id": "D811C3E8-F793-49A0-8522-0A6F2353CE7F",
+   "make": "GWM",
+   "model": "Wey G9",
+   "variant": "PHEV Hi4",
+   "modelYear": 2027,
+   "bodyType": "mpv",
+   "marketRegion": [
+    "AU"
+   ],
+   "batteryGrossKWh": 44.28,
+   "batteryUsableKWh": 44.28,
+   "batteryUsableIsEstimated": true,
+   "batteryChemistry": null,
+   "batteryWarrantyYears": null,
+   "batteryWarrantyKm": null,
+   "acChargerKW": null,
+   "acChargerPhases": null,
+   "acPlugType": null,
+   "dcChargerKW": null,
+   "dcPlugType": null,
+   "estimatedHomeChargeHours": null,
+   "evRangeKmWLTP": 155,
+   "evRangeKmNEDC": null,
+   "combinedRangeKm": 846,
+   "fuelConsumptionL100kmWLTP": 0.4,
+   "fuelConsumptionL100kmDepleted": null,
+   "electricConsumptionKWh100km": null,
+   "fuelTankLitres": null,
+   "towingCapacityKg": null,
+   "referenceL100km": null,
+   "engineCC": null,
+   "engineCylinders": 4,
+   "systemPowerKW": 324,
+   "systemTorqueNm": 642,
+   "driveType": "awd",
+   "specSources": [
+    "https://carsauce.com/news/2027-gwm-wey-g9-australian-price-specs",
+    "https://www.carexpert.com.au/car-news/gwm-debuts-premium-sub-brand-in-australia-with-luxurious-hybrid-people-mover",
+    "https://www.carsguide.com.au/car-news/gwms-premium-wey-brand-lands-in-australia-with-2026-wey-g9-hybrid-and-plug-in-hybrid",
+    "https://zecar.com/reviews/gwm-wey-g9-launch-australia-price-specs",
+    "https://thebeep.com.au/car-news/gwm-wey-g9-price-specs-australia/"
+   ],
+   "lastVerifiedDate": "2026-12-09",
+   "notes": "Added 9 Dec 2026 (vehicle sweep). Needs build 242 or later: earlier builds can't read a car with unpublished fields and leave it out of the list. Seven-seat people mover from GWM's Wey sub-brand, on sale from 4 Dec 2026 through GWM dealers, PHEV $81,990 d/a (the HEV, $75,990 d/a, is not a plug-in and has no row); first customer cars handed over at launch (CarSauce). 44.28 kWh unlabelled, so usable repeats it (CarSauce, CarsGuide, zecar, The Beep). Chemistry blank: NMC in CarExpert only (one AU outlet). GWM published no AC or DC charging rates and no battery warranty at launch (zecar, CarsGuide), so AC kW, phases, plug, home-charge hours, DC and warranty are blank. 155 km EV range and 846 km total are WLTP (CarSauce, CarExpert, CarsGuide); 0.4 L/100km is WLTP combined, battery charged (CarSauce, CarExpert, The Beep). 1.5 turbo four, cc not published. System 324 kW / 642 Nm (CarSauce, CarsGuide; The Beep 325 kW / 642 Nm, CarExpert 324 kW / 624 Nm). Towing blank: CarsGuide says the PHEV isn't rated to tow and The Beep lists none. Tank and kerb mass not published. No reference L/100km set, so the app's default applies.",
    "kerbMassKg": null
   }
  ]
