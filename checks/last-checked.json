@@ -1,8 +1,8 @@
 {
   "note": "When each dataset was last checked, written by the scheduled jobs (dates and results only, never a figure the apps use). The daily staleness alarm reads this. Dates are Sydney dates.",
   "plans": {
-    "date": "2026-12-07",
-    "result": "Energy plans v0.26.0 rebuilt from the government feed (936 plans)"
+    "date": "2026-12-14",
+    "result": "Energy plans v0.27.0 rebuilt from the government feed (931 plans)"
   },
   "vehicles": {
     "date": "2026-12-09",
