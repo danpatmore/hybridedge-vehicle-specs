@@ -5,8 +5,8 @@
     "result": "Energy plans v0.27.0 rebuilt from the government feed (931 plans)"
   },
   "vehicles": {
-    "date": "2026-12-09",
-    "result": "https://github.com/danpatmore/hybridedge-vehicle-specs/pull/22 (adds GWM Wey G9 PHEV, v1.35.0)"
+    "date": "2026-12-16",
+    "result": "https://github.com/danpatmore/hybridedge-vehicle-specs/pull/24 (report only, no data changes)"
   },
   "providers": {
     "date": "2026-12-09",
